@@ -29,6 +29,40 @@ yaml_end: true
 > [!note]+ [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat Supreme Court corruption]]
 > I spent several months thinking about this and (sorry, all you AI haterz) a little over fifteen minutes with Claude drafting it: a model bill to hobble corruption on the Supreme Court by (1) requiring complete financial disclosure from all SC justices for their full tenure to date plus the five preceding years, and (2) sending any findings that a justice knowingly and willfully refused to comply, or filed materially false or incomplete information, to Congress for possible impeachment. *We can do this!*
 
+***2026-11-30:*** [Museum of Drinking Water | Taipei Travel](https://www.travel.taipei/en/attraction/details/449) (🎩 FG)
+
+***2026-11-30:*** [The Democratic Urgency of Left-Wing Insurgency](https://www.un-diplomatic.com/p/the-democratic-urgency-of-left-wing?utm_id=97758_v0_s00_e0_tv0)
+
+***2026-11-30:*** vid: [1987 Train Ride to Coney Island](https://www.youtube.com/watch?app=desktop&v=JN4ATDfCYmo)
+
+***2026-11-30:*** right up there with decorative gourds: [Scott Seiss Retail Compilation](https://www.youtube.com/watch?v=P7KBcsdPhxA)
+
+***
+
+***2026-11-29:*** London event: [Launching the Mute Magazine Archive](https://www.ucl.ac.uk/slade/project/slade-art-and-technology-research-lab/shelf-life-launching-the-mute-magazine-archive-20261130-1730/)
+
+***2026-11-29:*** game: [Cul-de-Suck](https://msjessiemeghan.github.io/cul-de-suck/) (🎩 JL)
+
+***
+
+***2026-11-27:*** *ScienceDirect*: [Manhattan park soil bacteria has cytotoxic effects on lung cancer cells](https://www.sciencedirect.com/science/article/pii/S269312572600004X?via%3Dihub)
+
+***
+
+***2026-11-25:*** [Denver’s Waymo avenger](https://denverite.com/2026/11/24/denver-waymo-egging-laws/)
+
+***2026-11-25:*** NYT: RIP editorial legend [Gary Fisketjon]([https://archive.li/NK1BL](http://archive.today/2026.11.10-020403/https://www.nytimes.com/2026/11/09/obituaries/gary-fisketjon-dead.html)), his own scribblings [here](http://archive.today/2023.06.16-131352/https://www.washingtonpost.com/opinions/2023/06/16/cormac-mccarthy-novels-death-obituary/) and [here](https://www.vice.com/en/article/gary-fisk-v14n12/)
+
+***2026-11-25:*** Gregory Sholette, [The Radical Unpresent](https://mitpress.mit.edu/9780262054119/the-radical-unpresent/) (MITP)
+
+***2026-11-25:*** NYT: [How Jeffrey Epstein Grew His Sex-Trafficking Ring]([https://archive.li/6soPK](http://archive.today/2026.11.18-001555/https://www.nytimes.com/2026/11/15/magazine/epstein-victims-recruiting-trafficking.html))
+
+***2026-11-25:*** [Court halts sanctions against Autistici/Inventati - Freedom Press](https://freedompress.org.uk/2026/11/24/court-halts-sanctions-against-autistici-inventati/)
+
+***2026-11-25:*** ECGI: [Private Equity’s Accountability Deficit: The Case for Mandatory Disclosure](https://www.ecgi.global/publications/working-papers/private-equitys-accountability-deficit-the-case-for-mandatory)
+
+***
+
 ***2026-11-24:*** [Literary Hub » Abdelrahman ElGendy has won the National Book Award, despite the Times’ claims that he is ineligible.](https://lithub.com/abdelrahman-elgendy-has-won-the-national-book-award-despite-the-times-claims-that-he-is-ineligible/?link_source=ta_first_comment&taid=6b05ecd134e4140001a1236f&utm_campaign=trueanthem&utm_medium=social&utm_source=facebook)
 
 ***
