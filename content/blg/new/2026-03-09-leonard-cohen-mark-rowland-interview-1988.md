@@ -1,6 +1,6 @@
 ---
 yaml_begin: true
-title: 2026-03-09 leonard cohen mark rowland interview 1988
+title: Leonard Cohen interviewed by Mark Rowland, Musician, 1988
 description: an OCRed interview of Mark Rowland’s interview with LC (Musician mag, July 1988)
 extract: ""
 created: 2026-03-09 17:36

@@ -1,6 +1,6 @@
 ---
 yaml_begin: true
-title: 2026-06-14 Latin American cybernetic projects
+title: Latin American cybernetic projects
 description: all signal, no noise — with links!
 extract: ”Cybersyn was one node in a vast number of continental cybernetic projects in the Latin American region that, for roughly two decades, provided ideas on feedback, planning, and modelling that were directly incorporated into State-backed and think-tank projects.”
 created: 2026-06-14 17:57

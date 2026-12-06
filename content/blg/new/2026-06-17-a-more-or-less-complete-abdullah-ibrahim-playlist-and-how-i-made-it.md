@@ -1,6 +1,6 @@
 ---
 yaml_begin: true
-title: 2026-06-17 a more or less complete Abdullah Ibrahim playlist and how I made it
+title: A more or less complete Abdullah Ibrahim playlist, and how I made it
 description: the closest thing there is to a chronological discography for Ibrahim on Spotify
 extract: Share and enjoy!
 created: 2026-06-17 17:32

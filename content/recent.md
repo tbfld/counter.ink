@@ -15,8 +15,6 @@ date: 2026-04-15
 tags:
   - directory
 aliases:
-  - index
-  - home
   - recent-(Conflicted-copy-iPhone-202609021231)
 notitle: true
 status: published

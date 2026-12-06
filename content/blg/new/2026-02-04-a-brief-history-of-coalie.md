@@ -1,6 +1,6 @@
 ---
 yaml_begin: true
-title: 2026-02-04 a brief history of coalie
+title: A brief history of Coalie
 description: how a tongue-in-cheek mascot became a brain-dead ideologue
 extract: reducing workers to the products they make and investing commodities with NPC-like vitality
 created: 2026-02-04 09:50
