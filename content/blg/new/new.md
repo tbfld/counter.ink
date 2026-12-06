@@ -83,7 +83,7 @@ yaml_end: true
 > Bed Bath & Beyond Meat
 
 ***
-> [!note]+ [[2026-0803-velvet-underground-interview-third-ear-1970|2026-08-03-velvet underground interview third ear 1970]]
+> [!note]+ [[2026-08-03-velvet-underground-interview-third-ear-1970|2026-08-03-velvet underground interview third ear 1970]]
 > **Lou:** Now that’s a silly question.
 
 > [!note]+ [[2026-07-29-peeling-in-the-years|2026-07-29-peeling in the years]]
@@ -287,7 +287,7 @@ yaml_end: true
 > [!note]+ [[2026-02-22-an-epidemic-of-pseudo-suicides|2026-02-22 an epidemic of pseudo-suicides]]
 > when police say a lynching is a suicide
 
-> [!note]+ [[2026-02-20two-thoughts-on-ethics|2026-02-20 two thoughts on ethics]]
+> [!note]+ [[2026-02-20-two-thoughts-on-ethics|2026-02-20 two thoughts on ethics]]
 > if we’ve given up on ethics, we might as well just give up
 
 > [!note]+ [[2026-02-19-question-of-the-day|2026-02-19 question of the day]]

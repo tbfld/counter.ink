@@ -12,7 +12,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "counter.ink",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    ignorePatterns: ["private", "templates", ".obsidian", "**/*Conflicted copy*", "**/*conflicted copy*"],
     defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",

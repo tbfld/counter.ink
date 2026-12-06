@@ -11,6 +11,7 @@ order:
 enableToc: true
 permalink:
 aliases:
+  - blg/new/2026-0803-velvet-underground-interview-third-ear-1970
 publish: true
 date: 2026-08-03
 tags:
