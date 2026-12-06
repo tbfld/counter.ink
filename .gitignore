@@ -29,3 +29,7 @@ pipeline/staging/
 
 # Local preview output (hidden from Obsidian; see local-preview script)
 .site/
+
+# Sync-conflict copies (iCloud/Obsidian) must never publish
+*Conflicted copy*
+*conflicted copy*

@@ -11,6 +11,7 @@ order:
 enableToc: true
 permalink:
 aliases:
+  - blg/new/2026-04-08-Luftgründer
 publish: true
 date: 2026-04-08
 tags:

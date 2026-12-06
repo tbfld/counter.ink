@@ -17,6 +17,7 @@ tags:
 aliases:
   - index
   - home
+  - recent-(Conflicted-copy-iPhone-202609021231)
 notitle: true
 status: published
 RSS: false
@@ -836,7 +837,7 @@ yaml_end: true
 
 ***
 
-> [!note]+ [[2026-0803-velvet-underground-interview-third-ear-1970|2026-08-03-velvet underground interview third ear 1970]]
+> [!note]+ [[2026-08-03-velvet-underground-interview-third-ear-1970|2026-08-03-velvet underground interview third ear 1970]]
 > Lou: Now that’s a silly question.
 
 ***2026-08-03:*** [SNES Donkey Kong Country online!](https://rec0ded88.com/snes/play-donkey-kong-country/)
@@ -2087,7 +2088,7 @@ in the Humanities and the Humanistic Social Sciences](https://cdn.vanderbilt.edu
 
 ***
 
-> [!note]+ [[2026-02-20two-thoughts-on-ethics|2026-02-20 two thoughts on ethics]]
+> [!note]+ [[2026-02-20-two-thoughts-on-ethics|2026-02-20 two thoughts on ethics]]
 > if we’ve given up on ethics, we might as well just give up
 
 ***2026-02-20:*** [Institute for the Study of War’s Russian Offensive Campaign Assessment](https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-february-19-2026/)

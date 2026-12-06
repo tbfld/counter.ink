@@ -11,6 +11,7 @@ order:
 enableToc: true
 permalink:
 aliases:
+  - blg/new/2026-02-20two-thoughts-on-ethics
 publish: true
 date: 2026-02-20
 tags:
