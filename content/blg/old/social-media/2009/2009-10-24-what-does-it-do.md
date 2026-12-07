@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2009-10-24 what does it do
-description: "an image post titled “what does it do” from 2009, with the caption “Good question.” [CL]"
+description: "an image post titled “what does it do” from 2009, with the caption “Good question.” [CL] [tk]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

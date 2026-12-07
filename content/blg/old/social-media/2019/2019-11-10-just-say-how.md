@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-10 just say how
-description: "an image post titled “just say how” from 2019 [CL]"
+description: "an image post titled “just say how” from 2019 [CL] [tk]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25
