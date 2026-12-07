@@ -27,14 +27,35 @@ yaml_end: true
 
 ### 2026-12
 
+
+***2026-12-07:*** [I/O/D index](https://web.archive.org/web/20261118083506/https://bak.spc.org/iod/)
+
+***2026-12-07:*** [Florian Cramer: Automatisms and Their Constraints](https://web.archive.org/web/20070215185215/http://pzwart.wdka.hro.nl/mdr/research/fcramer/wordsmadeflesh/07-chapter_4/)
+
+***2026-12-07:*** ancient history: [Robot Wisdom auxiliary](https://robotwisdom2.blogspot.com/)
+
+***2026-12-07:*** [SPELUNKR](https://spelunkr.tv/): pseudo–cable tv pulled from the the Internet Archive
+
+***2026-12-07:*** [5-hour reenactment of the Pelicot trial](https://www.the-independent.com/arts-entertainment/theatre-dance/features/gisele-pelicot-trial-play-london-review-kate-winslet-b3094589.html)
+
+***2026-12-07:*** [The True Coin of Our Shared Dreams: David Graeber, value, and the art of turning the bones](https://olh.openlibhums.org/article/id/28673/)
+
+***2026-12-07:*** [Atmosphere Groups · An open spec for groups on atproto](https://www.o.com/)
+
+***2026-12-07:*** [cop sculpture on Instagram](https://www.instagram.com/cop.sculpture/) (backstory [[1993–94 > Cop Sculpture|here]]]
+
 ***2026-12-07:*** updated! [[images]]
 
 ***
 
-### 2026-11
+### 2026-12
 
 > [!note]+ [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat Supreme Court corruption]]
 > I spent several months thinking about this and (sorry, all you AI haterz) a little over fifteen minutes with Claude drafting it: a model bill to hobble corruption on the Supreme Court by (1) requiring complete financial disclosure from all SC justices for their full tenure to date plus the five preceding years, and (2) sending any findings that a justice knowingly and willfully refused to comply, or filed materially false or incomplete information, to Congress for possible impeachment. *We can do this!*
+
+***
+
+### 2026-11
 
 ***2026-11-30:*** my kinda *Rezeptionsästhetik*: [On the reception and detection of pseudo-profound bullshit | Judgment and Decision Making](https://www.cambridge.org/core/journals/judgment-and-decision-making/article/on-the-reception-and-detection-of-pseudoprofound-bullshit/0D3C87BCC238BCA38BC55E395BDC9999)
 
