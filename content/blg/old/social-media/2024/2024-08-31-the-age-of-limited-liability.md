@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-31 the age of limited liability
-description: 
+description: "on the Age of Limited Liability, which he argues needs to end [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

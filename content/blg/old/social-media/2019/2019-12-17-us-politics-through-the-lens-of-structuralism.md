@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-17 us politics through the lens of structuralism
-description: 
+description: "on Georges Dumézil’s Mitra-Varuna and a structuralist lens on US politics [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-07 reply to keith sanborn
-description: 
+description: "a 1998 nettime reply to Keith Sanborn [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

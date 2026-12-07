@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-01-22 weev before and after
-description:
+description: "a comparison of weev’s views on blogging before and after [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

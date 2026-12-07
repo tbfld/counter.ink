@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-10-13 anti protest curricula
-description: 
+description: "on a two-day protest-tactics course that he compares to junk inherited from anti-guerrilla thinking [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

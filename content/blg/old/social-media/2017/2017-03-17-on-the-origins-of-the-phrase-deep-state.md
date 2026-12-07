@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-03-17 on the origins of the phrase deep state
-description: 
+description: "on the obscure origins of the phrase “deep state,” via a New York Times story [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-27 wikileaks as a template
-description: 
+description: "an excerpt from something tb wrote eight years earlier about WikiLeaks and Cablegate, applied to the Mueller Report [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-06-06 postmodern cereals
-description:
+description: "an image post titled “postmodern cereals” from 2016, with the caption “Still great” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

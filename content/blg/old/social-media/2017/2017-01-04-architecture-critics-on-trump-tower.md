@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-04 architecture critics on trump tower
-description: 
+description: "on architecture critics’ praise of Trump Tower in 1984, including Ada Louise Huxtable [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

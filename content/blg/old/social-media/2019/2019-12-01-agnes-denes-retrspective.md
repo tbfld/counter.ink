@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-01 agnes denes retrspective
-description: 
+description: "on seeing the Agnes Denes retrospective at The Shed, with notes written the next morning [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

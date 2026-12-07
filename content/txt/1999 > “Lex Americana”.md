@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999 > "Lex Americana"
-description: 
+description: "a 1999 essay, “Lex Americana,” written for the catalog of Vuk Ćosić’s Contemporary ASCII exhibition in Ljubljana [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

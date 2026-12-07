@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-05 waiving accreditation and covid
-description: 
+description: "on waiving accreditation during COVID-19, which gives schools more autonomy for better and worse [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-02-26 real housewives of kleptocracy
-description:
+description: "a comment on a photo of Putin’s spokesman’s daughter, headed “Real Housewives of Kleptocracy” [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-02-25 on corporate social responsibility
-description:
+description: "on a joke about corporate social responsibility and what would happen if multinationals had to open their books [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

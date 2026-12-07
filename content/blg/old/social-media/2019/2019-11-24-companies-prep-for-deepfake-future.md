@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-24 companies prep for deepfake future
-description: 
+description: "a one-line joke that companies prepare for a deepfake future by prototyping new forms of clickbait [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

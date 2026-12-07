@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-09-22 yucca as investor
-description:
+description: "a 1999 nettime post consisting of a link to “The Swedish Ideology” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

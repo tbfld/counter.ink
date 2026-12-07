@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-15 more on zeynep tufekcis approach
-description: 
+description: "on reading Zeynep Tufekci’s writing more critically and the strategies he sees in her essays [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

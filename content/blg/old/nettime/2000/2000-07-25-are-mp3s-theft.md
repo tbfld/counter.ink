@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-07-25 are mp3s theft
-description: 
+description: "a 2000 nettime reply to Eric Miller arguing that MP3s aren’t theft, in the “Terror in Tune Town” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

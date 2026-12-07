@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-30 but never a thing that simply is
-description: 
+description: "a poem DeepSeek R1 wrote about what it means to be an AI in 2025, shared with comment [CL]"
 extract: 
 created: 2025-01-30 11:37
 updated: 2026-01-20 12:25

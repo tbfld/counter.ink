@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-01 constitutional phun
-description: 
+description: "on Constitutional trivia about whether Trump can cancel or postpone the election [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

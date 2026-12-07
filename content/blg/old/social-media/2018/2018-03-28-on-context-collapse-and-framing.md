@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-03-28 on context collapse and framing
-description:
+description: "on social media “context collapse” and why framing itself is the problem [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-29 on student debt
-description: 
+description: "on American academics’ near-complete silence about higher ed’s toxic financial model and student debt [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

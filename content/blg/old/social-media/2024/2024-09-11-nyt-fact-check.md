@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-11 nyt fact check
-description: 
+description: "on a New York Times “fact check” and its pretense that the author brings no preconceptions [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

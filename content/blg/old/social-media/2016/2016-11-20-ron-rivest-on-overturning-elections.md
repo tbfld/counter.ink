@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-20 ron rivest on overturning elections
-description: 
+description: "on Ron Rivest’s suggestion that dice, pencil and paper could audit ballots from Missouri [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

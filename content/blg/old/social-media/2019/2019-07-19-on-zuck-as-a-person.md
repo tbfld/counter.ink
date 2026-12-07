@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-19 on zuck as a person
-description: 
+description: "on a photo of Mark Zuckerberg in a mime-like sunscreen mask [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

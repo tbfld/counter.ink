@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-10 today is the wrong day
-description:
+description: "an image post titled “today is the wrong day” from 2019 [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

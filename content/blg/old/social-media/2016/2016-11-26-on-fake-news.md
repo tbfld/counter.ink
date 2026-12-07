@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-26 on fake news
-description: 
+description: "on fake news, in two comments upped from a thread about Trump and a tradition of cynical dishonesty [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

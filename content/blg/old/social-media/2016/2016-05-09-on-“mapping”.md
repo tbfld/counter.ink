@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-09 on “mapping”
-description: 
+description: "on the word “mapping” and how it has largely devolved into meaning almost anything [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2025-02-14 22:04

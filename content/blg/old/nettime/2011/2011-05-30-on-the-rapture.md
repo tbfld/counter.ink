@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-05-30 on the rapture
-description: 
+description: "a 2011 nettime reply on the rapture billboard and older Christian eschatological traditions [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

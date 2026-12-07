@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-14 on manhattanhenge
-description: 
+description: "on Manhattanhenge, in a comment about bonding through negativity [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

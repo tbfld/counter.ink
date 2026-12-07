@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1996-02-19 a reply to jp barlow
-description: 
+description: "a 1996 nettime reply to John Perry Barlow, disputing his “Marxism-Leninism” label for the list’s posts [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

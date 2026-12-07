@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-05-22 unabomber critique of conference fees
-description:
+description: "a 2011 nettime reply to John Hopkins on ISEA 2011 conference fees and a Unabomber-style critique [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

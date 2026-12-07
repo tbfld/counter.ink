@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-12 a fathers regret
-description:
+description: "on a short video of a father’s regret and a reminder not to trash an entire sector of the US [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

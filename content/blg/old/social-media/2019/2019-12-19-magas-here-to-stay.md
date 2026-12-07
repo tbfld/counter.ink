@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-19 magas here to stay
-description: 
+description: "on what holds the GOP together, based on members’ remarks: entitlement, resentment, conformity and projection [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

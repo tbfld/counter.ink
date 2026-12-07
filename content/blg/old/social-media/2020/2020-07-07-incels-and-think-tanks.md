@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-07 incels and think tanks
-description: 
+description: "on a think-tank essay apologizing for lining up for government handouts, prompted by a cheap laugh [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

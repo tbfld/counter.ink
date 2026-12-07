@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-03-31 interview with a search engine
-description: 
+description: "a 2000 nettime post forwarding “Interview with the Search Engine” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-06 modified holzer 2
-description: 
+description: "an image post titled “modified holzer 2” from 2018 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

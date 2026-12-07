@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-08 on clicktivism
-description: 
+description: "on clicktivism and the depths of mutual misunderstanding, with reference to the Twitter-fueled uprisings [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

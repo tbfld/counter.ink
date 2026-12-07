@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-05-27 a reply to jp barlow
-description: 
+description: "a 1997 nettime reply to John Perry Barlow on the Piran Nettime Manifesto, set in monospace to preserve its full justification [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

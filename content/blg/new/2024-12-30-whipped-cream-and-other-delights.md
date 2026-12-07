@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-30 Whipped Cream and Other Delights
-description: 
+description: "Christopher Bickel on the irrationally angry reactions to a photo of Herb Alpert’s Whipped Cream and Other Delights in record-collector groups [CL]"
 extract: 
 created: 2024-12-30 12:40
 updated: 2026-01-20 12:25

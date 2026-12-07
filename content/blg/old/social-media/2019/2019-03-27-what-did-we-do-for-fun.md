@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-27 what did we do for fun
-description: 
+description: "a one-line question about what people did for fun before they could text their kids [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

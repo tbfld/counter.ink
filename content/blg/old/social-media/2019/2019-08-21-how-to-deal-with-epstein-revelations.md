@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-21 how to deal with epstein revelations
-description: 
+description: "on how Joi Ito handled revelations about the Media Lab’s ties to Jeffrey Epstein [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-18 extruded letterforms
-description: 
+description: "on extruded letterforms, with script turned into layered dimensions and circuits [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

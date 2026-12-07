@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-05 deterring politicians
-description: 
+description: "on Boris Johnson’s approach to electoral politics and how the left should respond [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

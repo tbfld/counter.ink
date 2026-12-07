@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-07-29 i know a first draft of history when i see one
-description: 
+description: "on a journalist hitting stride writing the first draft of history [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

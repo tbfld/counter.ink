@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-30 even pol pot
-description: 
+description: "on people posting “even Pol Pot condemns Trump” and what it reveals [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-03-12 on functional or informational purpose
-description:
+description: "an image post titled “on functional or informational purpose” from 2013 [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

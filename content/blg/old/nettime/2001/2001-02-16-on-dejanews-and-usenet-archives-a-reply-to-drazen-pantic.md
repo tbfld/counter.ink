@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-02-16 on dejanews and usenet archives a reply to drazen pantic
-description: 
+description: "a 2001 nettime reply to Drazen Pantic on the sale of Usenet archives and the digitization of bibliography [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

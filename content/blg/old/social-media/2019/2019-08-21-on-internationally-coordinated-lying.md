@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-21 on internationally coordinated lying
-description: 
+description: "on political media consultant culture and the rise of transnational networks of coordinated lying [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

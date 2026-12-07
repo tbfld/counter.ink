@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-27 on hariris sapiens
-description: 
+description: "provisional conclusions from listening to Yuval Harari’s Sapiens [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

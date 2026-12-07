@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-02-22 do the f what you want license
-description:
+description: "a nettime note on the WTFPL v2, the “do what the f you want” license [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

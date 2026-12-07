@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-02-28 cybersitter filter list
-description: 
+description: "a 1999 nettime post of the plaintext word lists in the Cybersitter filter file [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

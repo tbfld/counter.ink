@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-05 dataviz as white flight
-description: 
+description: "an announcement of a tour/talk at Tactical Tech’s Glass Room, on dataviz as white flight [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

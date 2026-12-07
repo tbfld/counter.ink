@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-02 the liberal denialist complex
-description: 
+description: "on liberal denial about Trump following through on his campaign promises and hatreds [CL]"
 extract: 
 created: 2025-02-02 10:24
 updated: 2026-01-20 12:25

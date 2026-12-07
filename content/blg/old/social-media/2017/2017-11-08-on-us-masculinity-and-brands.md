@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-08 on us masculinity and brands
-description: 
+description: "on US masculinity and brands, and the American focus on psychology as the lens for everything [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

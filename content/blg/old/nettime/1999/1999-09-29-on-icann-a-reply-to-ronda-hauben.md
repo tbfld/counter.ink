@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-09-29 on icann a reply to ronda hauben
-description: 
+description: "a 1999 nettime reply to Ronda Hauben on the US DoC/ICANN/NSI agreement and US media coverage [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-23 brecht quote
-description: 
+description: "an image post titled “brecht quote” from 2016 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

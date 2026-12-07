@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-01 zlast zupper
-description: 
+description: "a one-line post about something that took far too long [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

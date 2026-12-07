@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008-12-04 on the history of rightist terror in the us 2
-description: 
+description: "a 2008 nettime reply to Saskia Sassen on cities and new wars after Mumbai, and the history of rightist terror in the US (part 2) [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

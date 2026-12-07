@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-21 a luna moth
-description: 
+description: "a post of a luna moth, “moth of the day” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

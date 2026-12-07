@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2002-09-28 patrice riemens and gaston roberge
-description: 
+description: "a 2002 nettime post of Patrice Riemens in conversation with Gaston Roberge, originally misdirected by a mail filter [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

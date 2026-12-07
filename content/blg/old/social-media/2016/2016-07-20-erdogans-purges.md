@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-20 erdogans purges
-description:
+description: "on the speed, scale and scope of Erdoğan’s purges five days into the coup [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

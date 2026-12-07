@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-10-05 michael gurstein rip
-description:
+description: "a remembrance of Michael Gurstein, an early nettimer [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

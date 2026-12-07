@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-03-16 eno vacuuming
-description:
+description: "a quote from Brian Eno on how singing along to gospel records while vacuuming paid off [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-01-24 syllabus boilerplate
-description:
+description: "on a syllabus line about misophonia and crinkling sounds [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

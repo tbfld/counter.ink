@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-03-24 emus all the way down
-description:
+description: "on running WordPerfect 1.0.5 under OS X 10.6.2 and wanting WP 5.2 for DOS [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

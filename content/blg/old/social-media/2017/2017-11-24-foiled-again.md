@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-24 foiled again
-description: 
+description: "on elite credentials with no way to use the skills a person was about to contribute [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

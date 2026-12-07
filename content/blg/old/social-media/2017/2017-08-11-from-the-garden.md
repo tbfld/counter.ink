@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-11 from the garden
-description: 
+description: "an image post titled “from the garden” from 2017 [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

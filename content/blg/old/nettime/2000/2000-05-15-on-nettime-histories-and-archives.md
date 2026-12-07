@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-05-15 on nettime histories and archives
-description: 
+description: "a 2000 nettime reply on where to find nettime archives and histories [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

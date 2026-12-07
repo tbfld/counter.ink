@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-03-09 edus and covid
-description: 
+description: "on universities moving to remote learning in response to COVID-19, with Amherst jumping ahead [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

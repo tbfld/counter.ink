@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-12-19 on the turkish pseudo coup and zeynep tufekci
-description: 
+description: "on the Turkish pseudo-coup and Zeynep Tufekci, and the roles of the New York Times and CNN [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

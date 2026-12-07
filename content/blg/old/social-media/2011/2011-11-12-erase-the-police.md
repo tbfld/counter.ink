@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-11-12 erase the police
-description:
+description: "on the NYT covering up the demonstrations around the world by plugging its ears [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

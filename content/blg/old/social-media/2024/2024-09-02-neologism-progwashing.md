@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-02 neologism progwashing
-description: 
+description: "on the neologism “progwashing” and which direction to push it [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

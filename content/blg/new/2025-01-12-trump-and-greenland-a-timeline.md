@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-12 Trump and Greenland - a timeline
-description: 
+description: "a sourced, annotated timeline of Trump’s statements about buying Greenland, with a summary and bonus links [CL]"
 extract: 
 created: 2025-01-11 23:16
 updated: 2026-01-20 12:25

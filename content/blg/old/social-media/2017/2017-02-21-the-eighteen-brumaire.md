@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-02-21 the eighteen brumaire
-description: 
+description: "a passage from Marx’s Eighteenth Brumaire on the motley mixture of crying contradictions [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

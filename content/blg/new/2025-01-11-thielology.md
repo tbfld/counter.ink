@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-11 Thielology
-description: 
+description: "on Peter Thiel’s grandiose metaphors for the incoming Trump presidency, with a quote from Matthew Gault [CL]"
 extract: 
 created: 2025-01-11 11:22
 updated: 2026-01-20 12:25

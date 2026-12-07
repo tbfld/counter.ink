@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-04-13 dns and handedness
-description: 
+description: "a 1999 nettime post on the early history of Usenet, with a rant about handedness [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-28 sba 2 mayor u r not us
-description: 
+description: "on the Sergeants Benevolent Association’s response to Mayor de Blasio after an attack on a Jewish man [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

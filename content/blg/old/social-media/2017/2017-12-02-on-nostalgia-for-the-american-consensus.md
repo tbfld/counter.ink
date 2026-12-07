@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-02 on nostalgia for the american consensus
-description: 
+description: "on journalists’ nostalgia for an American consensus in coverage of the Mueller inquiry and Flynn’s fall [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

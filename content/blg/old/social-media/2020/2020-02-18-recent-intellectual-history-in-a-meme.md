@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-02-18 recent intellectual history in a meme
-description: 
+description: "an image post titled “recent intellectual history in a meme” from 2020 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

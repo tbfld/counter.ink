@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-04 genocide vs ethnic cleansing
-description: 
+description: "on why Moshe Ya’alon’s use of “ethnic cleansing” rather than “genocide” matters in the debate over who defines the terms [CL]"
 extract: 
 created: 2024-12-04 13:43
 updated: 2026-01-20 12:25

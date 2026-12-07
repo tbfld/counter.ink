@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-02-24 MIT hostnames
-description:
+description: "a 1999 nettime post of oddly named MIT hostnames, selected from 50,000 hosts [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

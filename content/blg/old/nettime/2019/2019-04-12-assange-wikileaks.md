@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-12 assange wikileaks
-description: 
+description: "a nettime reply to Morlock Elloi about Assange, WikiLeaks and their effect on public discourse [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

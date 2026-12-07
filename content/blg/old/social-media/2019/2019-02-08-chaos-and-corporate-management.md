@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-02-08 chaos and corporate management
-description: 
+description: "on Liza Featherstone’s article about the flight attendants’ union and its CHAOS strike tactic [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

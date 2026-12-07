@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-16 chain of effects
-description: 
+description: "on the many ways a new system can go wrong and the ambient dysfunction it adds [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

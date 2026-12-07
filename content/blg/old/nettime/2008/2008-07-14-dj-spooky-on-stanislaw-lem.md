@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008-07-14 dj spooky on stanislaw lem
-description:
+description: "a 2008 nettime reply to DJ Spooky on Stanisław Lem and Soviet Antarctica [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

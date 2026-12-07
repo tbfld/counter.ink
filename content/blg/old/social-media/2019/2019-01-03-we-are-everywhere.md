@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-01-03 we are everywhere
-description: 
+description: "an image post titled “we are everywhere” from 2019 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

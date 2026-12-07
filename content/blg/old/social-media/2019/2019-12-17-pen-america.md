@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-17 pen america
-description: 
+description: "on Suzanne Nossel’s tenure heading PEN America [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

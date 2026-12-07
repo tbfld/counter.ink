@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-18 on the carnivalesque and its abuses
-description: 
+description: "on whether Bakhtin’s carnivalesque applies now, and its abuses [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

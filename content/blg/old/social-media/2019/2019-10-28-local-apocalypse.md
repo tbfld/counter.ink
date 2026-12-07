@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-28 local apocalypse
-description: 
+description: "a proposal for the idea of a “local apocalypse,” or “localypse” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

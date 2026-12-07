@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-31 dimensional memeography
-description: 
+description: "a one-line post on dimensional memeography as both innovative and inevitable [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 201605 08 on the two party system
-description: 
+description: "on the two political parties as parasitic quangos, apart from their candidates and supporters [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

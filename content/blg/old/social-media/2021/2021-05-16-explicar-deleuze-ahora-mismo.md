@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-16 explicar deleuze ahora mismo
-description: 
+description: "an image post titled “explicar deleuze ahora mismo” from 2021 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

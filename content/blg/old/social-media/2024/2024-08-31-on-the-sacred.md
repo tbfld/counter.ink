@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-31 on the sacred
-description: 
+description: "on how everything now seems “sacred,” and the role of 9/11 and the neocons in that shift [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

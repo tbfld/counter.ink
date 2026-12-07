@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-04-14 worlds leading expert on wheel well stowaways
-description: 
+description: "on Stephen Veronneau, the world’s leading expert on wheel well stowaways, and his 1996 FAA paper [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

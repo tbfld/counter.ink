@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-06-15 donut strike
-description: 
+description: "on a donut-shop protest that turns out to involve veterans, not cops [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

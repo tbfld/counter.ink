@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-11 alienable rights
-description: 
+description: "on a future in which human rights become alienable because they are transactional [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

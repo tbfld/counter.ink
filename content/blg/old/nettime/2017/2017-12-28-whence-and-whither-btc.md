@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-28 whence and whither btc
-description:
+description: "a 2017 nettime reply on Bitcoin’s whence and whither, in the blockchain-use thread [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

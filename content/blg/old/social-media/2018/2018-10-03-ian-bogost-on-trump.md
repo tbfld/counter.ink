@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-10-03 ian bogost on trump
-description: 
+description: "on Ian Bogost’s story about emergency notification systems and the Trump alert [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

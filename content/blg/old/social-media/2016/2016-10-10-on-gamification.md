@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-10 on gamification
-description:
+description: "on how gamification came back to bite us, with one example [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

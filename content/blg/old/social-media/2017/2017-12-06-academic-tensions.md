@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-06 academic tensions
-description: 
+description: "a screenshot of a printed page about an oddity on university campuses, regarding students of literature [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

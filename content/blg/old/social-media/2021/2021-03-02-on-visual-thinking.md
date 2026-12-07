@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-02 on visual thinking
-description: 
+description: "on visual thinking and why most people intuitively do not want to think visually [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

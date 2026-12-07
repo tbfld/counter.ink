@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-10 the moruroa files
-description: 
+description: "on working with one of the main instigators of the Moruroa Files site on his next-level project [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

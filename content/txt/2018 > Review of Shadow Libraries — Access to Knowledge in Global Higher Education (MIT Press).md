@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018 > Review of Shadow Libraries — Access to Knowledge in Global Higher Education (MIT Press)
-description: 
+description: "a 2018 review of Joe Karaganis, ed., Shadow Libraries: Access to Knowledge in Global Higher Education [CL]"
 extract: 
 created: 2025-01-05 00:22
 updated: 2025-02-14 22:04

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-01 always make new expert mistakes
-description: 
+description: "on experts who treat sustained cluelessness as a chance to reassert their expertise [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

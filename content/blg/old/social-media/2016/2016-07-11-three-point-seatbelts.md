@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-11 three point seatbelts
-description: 
+description: "on Nils Bohlin and the monumental importance of the three-point seatbelt [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

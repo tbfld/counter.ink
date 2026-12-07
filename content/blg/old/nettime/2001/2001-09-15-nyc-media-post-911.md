@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-09-15 nyc media post 911
-description: 
+description: "a 2001 nettime post on how coverage of New York’s response developed after 9/11 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

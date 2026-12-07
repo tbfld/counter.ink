@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-02 potus jcs and nukes
-description: 
+description: "on the relationship between the president, the Joint Chiefs of Staff and nuclear codes [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

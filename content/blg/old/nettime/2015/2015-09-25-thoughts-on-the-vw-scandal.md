@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2015-09-25 thoughts on the vw scandal
-description: 
+description: "a 2015 nettime post arguing that the Volkswagen emissions scandal is a nettime topic [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

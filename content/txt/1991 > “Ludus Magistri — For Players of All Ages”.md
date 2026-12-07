@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1991 - “Ludus Magistri — For Players of All Ages”
-description: 
+description: "a 1991 essay, “Ludus Magistri — For Players of All Ages,” with a long introduction recalling his early work after college [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

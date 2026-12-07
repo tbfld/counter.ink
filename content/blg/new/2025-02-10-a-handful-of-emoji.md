@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-10 a handful of emoji
-description: 
+description: "a stanza from T. S. Eliot’s The Waste Land hidden inside a single emoji [CL]"
 extract: 
 created: 2025-02-10 10:43
 updated: 2026-01-20 12:25

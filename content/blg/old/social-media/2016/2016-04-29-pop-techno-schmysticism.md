@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-29 pop techno schmysticism
-description: 
+description: "on pop techno-mysticism and Omni magazine seeming to possess other magazines, such as Aeon [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

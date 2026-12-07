@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-04-23 NYT no obits today
-description: 
+description: "a 1999 nettime post on a slow day in the New York Times’ “ghoul pool” of obituaries [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

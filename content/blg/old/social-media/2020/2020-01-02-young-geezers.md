@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-02 young geezers
-description: 
+description: "on the claim that today’s 35-year-olds were born closer to the 1940s than to today [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

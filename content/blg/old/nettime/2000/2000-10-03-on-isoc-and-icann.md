@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-10-03 on isoc and icann
-description: 
+description: "a 2000 nettime reply to Toni Alatalo on ISOC and ICANN, in a thread on Al Gore and the Internet [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

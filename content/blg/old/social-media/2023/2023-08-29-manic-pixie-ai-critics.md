@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2023-08-29 manic pixie ai critics
-description: 
+description: "on AI “debates” that proceeded without pictures, and manic pixie AI critics [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

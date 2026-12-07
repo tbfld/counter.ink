@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-18 newport ads
-description:
+description: "on Newport’s old subway ads and a theory of “superliminal advertising” [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-08-24 09:37

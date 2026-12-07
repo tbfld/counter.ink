@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-01 covid and magic numbers
-description: 
+description: "on the swings in official US COVID-19 death estimates and what they say about the margin of error [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

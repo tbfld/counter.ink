@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-06-23 is it ecocide if you didnt know it
-description: 
+description: "on why the expert panel’s definition of ecocide is flawed, especially “unlawful or wanton acts” and knowledge [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

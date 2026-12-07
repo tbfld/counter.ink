@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-02-06 buttigiegs thesis
-description: 
+description: "on Pete Buttigieg’s Harvard thesis on Graham Greene’s The Quiet American, and the authors Burdick and Lederer [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

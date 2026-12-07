@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-17 the internet as a forgetting machine
-description: 
+description: "on the internet as a gigantic forgetting machine that we already knew about twenty years ago [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

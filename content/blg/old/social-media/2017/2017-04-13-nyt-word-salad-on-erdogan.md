@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-04-13 nyt word salad on erdogan
-description: 
+description: "on a New York Times passage about Erdoğan’s purge, which he calls word salad [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-17 on stud finders and moral compases
-description: 
+description: "a note first sent to a private mailing list about opportunists with stud finders instead of moral compasses [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

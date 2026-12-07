@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-10-31 Hurricane Sandy and art criticism
-description:
+description: "on Hurricane Sandy, Chelsea galleries and the claims of trillions in art losses [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

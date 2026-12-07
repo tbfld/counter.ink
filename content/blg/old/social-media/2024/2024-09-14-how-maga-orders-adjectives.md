@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-14 how maga orders adjectives
-description: 
+description: "on how MAGA orders its adjectives, and a Bourdieusian distinction in the making [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

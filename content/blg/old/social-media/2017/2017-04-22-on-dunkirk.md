@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-04-22 on dunkirk
-description:
+description: "on why Dunkirk is worth seeing, in a class with Full Metal Jacket and The Thin Red Line [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

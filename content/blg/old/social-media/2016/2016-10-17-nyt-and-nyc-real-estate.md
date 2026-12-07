@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-17 nyt and nyc real estate
-description:
+description: "a periodic reminder that the NYT has been the biggest booster of urban renewal through real estate for forty years [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

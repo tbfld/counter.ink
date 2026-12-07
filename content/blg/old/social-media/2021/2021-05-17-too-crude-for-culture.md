@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-17 too crude for culture
-description: 
+description: "on ML/AI critiques that focus on how crudely it reproduces constructs like race [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

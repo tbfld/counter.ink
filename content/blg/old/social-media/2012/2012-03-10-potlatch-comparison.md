@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-03-10 potlatch comparison
-description: 
+description: "a found-object post comparing a potlatch [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

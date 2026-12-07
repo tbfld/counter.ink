@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-11 datawashing and the left
-description: 
+description: "on data-washing, and 538’s report on research showing inequality is killing the American Dream [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-10-30 how us juridprudence has changed
-description: 
+description: "on how US jurisprudence has changed and the Republic dying by a thousand cuts rather than a discrete event [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

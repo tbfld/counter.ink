@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-12 the jk defense
-description: 
+description: "on the “JK” defense, and treating “just kidding” as an aggravating factor in sentencing [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

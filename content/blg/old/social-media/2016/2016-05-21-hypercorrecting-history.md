@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-21 hypercorrecting history
-description: 
+description: "on why Americans writing “an historian” trigger linguistic road rage [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

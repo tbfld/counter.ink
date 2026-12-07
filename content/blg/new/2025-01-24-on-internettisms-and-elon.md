@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-24 on internettisms and Elon
-description: 
+description: "on internet-isms like “if you know you know,” and the semiotics behind them, prompted by Elon Musk [CL]"
 extract: 
 created: 2025-01-24 11:13
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-06 a brilliant journalistic ui
-description: 
+description: "on a brilliant journalistic UI for an article that could spawn a mini-genre of writing [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-03 free art and technology
-description: 
+description: "on Leonardo seeking an unpaid, volunteer editor-in-chief for a role that could easily be full-time [CL]"
 extract: 
 created: 2025-01-03 18:22
 updated: 2026-01-20 12:25

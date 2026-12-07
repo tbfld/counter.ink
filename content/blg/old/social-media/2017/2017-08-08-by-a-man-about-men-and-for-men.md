@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-08 by a man about men and for men
-description:
+description: "on Pichai’s response to the Google pseudo-manifesto as ham-handed [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

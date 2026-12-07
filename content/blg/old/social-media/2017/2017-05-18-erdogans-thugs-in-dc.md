@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-05-18 erdogans thugs in dc
-description: 
+description: "on Erdoğan’s thugs in Washington DC and the clerisy that doesn’t understand [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

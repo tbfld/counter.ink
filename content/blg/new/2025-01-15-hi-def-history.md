@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-15 hi-def history
-description: 
+description: "on how quickly the average person’s ability to tell AI-generated material will disappear [CL]"
 extract: 
 created: 2025-01-15 12:00
 updated: 2026-01-20 12:25

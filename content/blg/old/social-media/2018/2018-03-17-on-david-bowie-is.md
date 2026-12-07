@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-03-17 on david bowie is
-description: 
+description: "on the David Bowie is exhibition at the Brooklyn Museum, squeezed into a jumble of spaces [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

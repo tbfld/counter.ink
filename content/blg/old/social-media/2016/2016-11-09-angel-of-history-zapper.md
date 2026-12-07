@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-09 angel of history zapper
-description: 
+description: "a joke announcement of an Angel of History Zapper for theory pals who quote Walter Benjamin [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

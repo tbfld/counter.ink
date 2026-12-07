@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-07 on responsible data
-description: 
+description: "a 2016 nettime post sharing a note sent to a “responsible data” list about how the Panama Papers were handled [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

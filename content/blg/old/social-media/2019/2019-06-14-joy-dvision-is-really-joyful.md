@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-06-14 joy dvision is really joyful
-description: 
+description: "another passage from Jon Savage’s Joy Division book [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

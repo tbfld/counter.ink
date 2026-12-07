@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-11 future historians undecided voters
-description: 
+description: "on “undecided voters” as journalism’s equivalent of the imaginary audience of “future historians” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

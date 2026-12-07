@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: nettime
-description:
+description: "a compilation of messages sent to nettime, the mailing list co-run for twenty-five years [CL]"
 extract:
 created: 2024-11-20 15:10
 updated: 2026-01-20 12:25

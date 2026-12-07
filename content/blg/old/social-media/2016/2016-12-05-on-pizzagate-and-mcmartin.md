@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-05 on pizzagate and mcmartin
-description: 
+description: "on Pizzagate and the McMartin trial, a reference that will make sense to longtime LA residents [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

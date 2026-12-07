@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-25 kavanaugh the forty year old virgin
-description:
+description: "on Kavanaugh’s claim to have been a virgin and the narrow definition of sexual assault it implies [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

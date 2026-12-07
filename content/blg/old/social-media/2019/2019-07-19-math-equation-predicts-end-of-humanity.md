@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-19 math equation predicts end of humanity
-description: 
+description: "on the argument that a math equation predicts the end of humanity, using the age of Rome’s Ponte Fabricio [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

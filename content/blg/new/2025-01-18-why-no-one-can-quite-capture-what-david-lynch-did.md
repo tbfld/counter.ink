@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-18 why no one can quite capture what David Lynch did
-description: 
+description: "on Roy Galán’s tribute to David Lynch and why his cinema is so hard to capture [CL]"
 extract: 
 created: 2025-01-18 10:48
 updated: 2026-01-20 12:25

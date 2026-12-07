@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-05 foreshortened photos and web design
-description: 
+description: "a request for examples of turn-of-the-millennium web design that used foreshortened photos of people looking up at the camera [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

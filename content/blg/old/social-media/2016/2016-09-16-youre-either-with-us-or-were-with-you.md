@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-16 youre either with us or were with you
-description: 
+description: "on Jeffrey Feldman’s analysis of why Clinton is disliked and Yglesias’s reading of it [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

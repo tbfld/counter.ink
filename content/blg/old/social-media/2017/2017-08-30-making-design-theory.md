@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-30 making design theory
-description: 
+description: "on a book about making design theory and the idea that theory was ever monolithic [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

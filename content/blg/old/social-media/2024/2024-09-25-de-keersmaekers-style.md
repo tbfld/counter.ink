@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-25 de keersmaekers style
-description: 
+description: "on a New York Times story about Anna Teresa de Keersmaeker’s problematic personal style [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

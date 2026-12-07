@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-04 on the forgotten history of economic schock therapy
-description:
+description: "on the forgotten history of shock therapy in 1990s Russia [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

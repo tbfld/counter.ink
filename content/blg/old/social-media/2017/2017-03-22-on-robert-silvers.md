@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-03-22 on robert silvers
-description: 
+description: "on bored-making clerisies and the assumption that whatever goes on in their heads is universal [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

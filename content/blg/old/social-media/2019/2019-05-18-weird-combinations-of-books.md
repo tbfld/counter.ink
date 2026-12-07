@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-05-18 weird combinations of books
-description: 
+description: "a quoted passage from Jon Savage’s book on Joy Division, headed “weird combinations of books” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-04-03 nyc is never coming back because it never left
-description: 
+description: "on the NYT’s 45 years of cheerleading real estate lobbies and the claim that NYC is never coming back because it never left [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

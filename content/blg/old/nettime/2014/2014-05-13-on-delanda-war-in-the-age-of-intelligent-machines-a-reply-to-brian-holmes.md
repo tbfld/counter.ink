@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2014-05-13 on delanda war in the age of intelligent machines a reply to brian holmes
-description: 
+description: "a nettime reply to Brian Holmes on Manuel De Landa’s War in the Age of Intelligent Machines, in a thread on tensions among Bay Area elites [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

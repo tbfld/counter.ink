@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000 > "Exporting the Apocalypse"
-description: 
+description: "a 2000 review in Mute of Lawrence Lessig’s Code and Other Laws of Cyberspace, “Exporting the Apocalypse” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

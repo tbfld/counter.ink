@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-08 gingrich the monarchist
-description: 
+description: "on Gingrich as a monarchist and what his “old world” remark implies [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

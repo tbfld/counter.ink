@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-07 the skys the limit
-description: 
+description: "a pull quote about a future sold so a few could make unimaginable money, and the line that the sky was the limit [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

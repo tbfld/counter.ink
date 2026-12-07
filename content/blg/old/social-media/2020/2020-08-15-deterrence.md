@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-15 deterrence
-description: 
+description: "on deterrence, arguing the way to beat US oligarchism is punishments that outweigh the rewards of corruption [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

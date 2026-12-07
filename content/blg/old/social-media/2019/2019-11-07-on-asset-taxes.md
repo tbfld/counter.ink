@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-07 on asset taxes
-description: 
+description: "on the difficulty of valuing assets under a wealth tax [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

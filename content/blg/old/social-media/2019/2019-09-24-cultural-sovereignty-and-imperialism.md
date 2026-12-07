@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-24 cultural sovereignty and imperialism
-description: 
+description: "on Mark Thompson’s lament about “a total loss of culture sovereignty” and Jack Lang’s 1982 complaint about US cultural imperialism [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

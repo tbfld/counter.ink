@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-06 fb censorship screenshots
-description: 
+description: "on Facebook removing some of his posts and comments, with a friend’s take on people posting screenshots of censored posts [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

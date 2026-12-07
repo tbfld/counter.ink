@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-06 disregard for younger lives
-description: 
+description: "on a prominent legal thinker hoping Epstein’s sex tapes are “all revealed,” and what that implies [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

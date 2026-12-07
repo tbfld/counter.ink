@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-04 international turbofascist networking
-description: 
+description: "on a point about international turbofascist networking involving Taiwan’s president and Trump [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

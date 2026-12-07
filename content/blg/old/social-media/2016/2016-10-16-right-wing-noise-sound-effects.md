@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-16 right wing noise sound effects
-description:
+description: "on right-wing noise and a chronology that, if accurate, is strongly suggestive [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

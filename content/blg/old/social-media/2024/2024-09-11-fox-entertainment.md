@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-11 fox entertainment
-description: 
+description: "on why Fox News can claim in court that it’s “entertainment” rather than news without consequences [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 20:23

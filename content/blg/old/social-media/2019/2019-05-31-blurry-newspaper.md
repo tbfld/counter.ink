@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-05-31 blurry newspaper
-description: 
+description: "a joke about starting a newspaper whose pages are blurry unless you pay [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

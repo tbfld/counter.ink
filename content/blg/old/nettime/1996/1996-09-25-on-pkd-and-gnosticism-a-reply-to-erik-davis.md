@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1996-09-25 on pkd and gnosticism a reply to erik davis
-description: 
+description: "a 1996 nettime reply to Erik Davis on Philip K. Dick, gnosticism and divine interference [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

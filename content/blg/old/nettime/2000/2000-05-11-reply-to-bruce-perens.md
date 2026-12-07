@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-05-11 reply to bruce perens
-description: 
+description: "a 2000 nettime reply to Bruce Perens on Napster and the music industry [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

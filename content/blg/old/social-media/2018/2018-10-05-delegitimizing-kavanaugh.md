@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-10-05 delegitimizing kavanaugh
-description: 
+description: "on 2,400 law professors signing a letter opposing Kavanaugh and what it signals [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

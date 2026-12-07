@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-23 illustration and computation
-description: 
+description: "on illustration and computation, and why the 1970s were when the potential was first visible [CL]"
 extract: 
 created: 2024-11-24 09:11
 updated: 2026-01-20 12:25

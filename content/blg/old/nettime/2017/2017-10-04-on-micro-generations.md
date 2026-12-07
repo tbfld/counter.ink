@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-10-04 on micro generations
-description:
+description: "a 2017 nettime reply to David Garcia on micro-generations and “thought rhythms” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

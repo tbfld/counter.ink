@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-27 we want it now
-description: 
+description: "on impatience with leftists criticizing Biden and Harris for not going far enough [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-22 both sides now
-description: 
+description: "on Glenn Greenwald and a New York Times line he calls both-sidesism about Brazil’s Jair Bolsonaro [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

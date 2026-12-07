@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-13 Don Martin jazz covers
-description: 
+description: "on album covers Don Martin designed for the Prestige label, and how his Mad magazine style became so established [CL]"
 extract: 
 created: 2024-12-13 13:19
 updated: 2026-01-20 12:25

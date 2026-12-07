@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-27 timeless nonsense about art school
-description: 
+description: "on an article about art school that could have been written twenty years ago and still be out of date [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

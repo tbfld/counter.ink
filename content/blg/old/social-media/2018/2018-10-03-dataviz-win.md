@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-10-03 dataviz win
-description: 
+description: "on a dataviz that is the equivalent of winning a lottery, designed to drive the Tuftean hordes insane [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

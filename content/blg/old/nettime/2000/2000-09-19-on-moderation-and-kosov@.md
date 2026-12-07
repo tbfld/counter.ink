@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-09-19 on moderation and kosov@
-description:
+description: "a 2000 nettime reply to Stefan Krempl on list moderation and the Kosovo war [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

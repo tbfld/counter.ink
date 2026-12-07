@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-30 bestriding the world
-description:
+description: "on a passage about the Republican leadership’s duty to the world that “our imperium bestrides” [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

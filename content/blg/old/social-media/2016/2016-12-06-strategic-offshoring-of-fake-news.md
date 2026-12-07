@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-06 strategic offshoring of fake news
-description: 
+description: "on the strategic offshoring of fake news and what a deep dig into the Macedonian and Russian stories might find [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

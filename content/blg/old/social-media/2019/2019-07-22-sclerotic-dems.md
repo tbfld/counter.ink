@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-22 sclerotic dems
-description: 
+description: "on why the Democrats won’t win back all the constituencies they’ve shed [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

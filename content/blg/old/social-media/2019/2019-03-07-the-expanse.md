@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-07 the expanse
-description: 
+description: "on The Expanse and its random banal objects, like car-storage pods, in a cosmic setting [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

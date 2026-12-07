@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2014-02-16 on conjunctural analysis
-description: 
+description: "a nettime post on conjunctural analysis, replying to Brian Holmes [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

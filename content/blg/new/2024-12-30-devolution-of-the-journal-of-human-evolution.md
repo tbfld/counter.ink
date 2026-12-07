@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-30 devolution of the Journal of Human Evolution
-description: 
+description: "on the entire editorial board of the Journal of Human Evolution resigning en masse over Elsevier’s pressure [CL]"
 extract: 
 created: 2024-12-30 11:40
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-21 on our changing sense of color
-description: 
+description: "on how social media compression leads people to crank up photo saturation and our changing sense of color [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

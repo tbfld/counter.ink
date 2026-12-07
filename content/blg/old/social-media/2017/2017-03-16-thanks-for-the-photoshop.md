@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-03-16 thanks for the photoshop
-description:
+description: "a note thanking Business Insider for a Photoshop genius moment [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

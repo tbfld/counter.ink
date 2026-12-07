@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-08 og joke notebooks
-description: 
+description: "on finding a grandfather’s notebook of bad jokes and one-liners, and an earlier paper on a letter by St. Jerome [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

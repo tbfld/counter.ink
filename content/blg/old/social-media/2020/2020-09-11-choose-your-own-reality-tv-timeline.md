@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-09-11 choose your own reality tv timeline
-description: 
+description: "on a claim about “transgender Black Marxists” seeking to overthrow the US, and the idea of choosing your reality-TV timeline [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

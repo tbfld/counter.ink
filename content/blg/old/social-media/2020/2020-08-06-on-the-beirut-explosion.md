@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-06 on the beirut explosion
-description: 
+description: "on the Beirut explosion and the need for a jurisprudence modeled on war crimes tribunals but applied in peacetime [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

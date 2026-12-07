@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-23 trampling studies
-description: 
+description: "on the phrase “trampling studies” and the origin of “desire paths” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

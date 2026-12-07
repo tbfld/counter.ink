@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-02-16 names for j6ers
-description: 
+description: "on needing a blanket name for GOP crazies that doesn’t include “Trump” in any form [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2009-10-10 computer center
-description:
+description: "a post of Columbia University’s original Computer Center, described as old-school [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

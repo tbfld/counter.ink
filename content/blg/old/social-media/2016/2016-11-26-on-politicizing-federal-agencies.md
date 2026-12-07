@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-26 on politicizing federal agencies
-description: 
+description: "on why mainline Democratic institutions are silent about the politicization of federal agencies [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

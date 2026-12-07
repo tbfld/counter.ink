@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-07-08 mfx for metaphysical fx
-description: 
+description: "on how special effects forked in the mid-1980s, and the shift to what he calls metaphysical effects in recent TV [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-28 reset blocked memories
-description: 
+description: "an image post titled “reset blocked memories” from 2020 [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-08 what keeps mankind alive
-description: 
+description: "on a song from The Threepenny Opera stuck in his head, and why the play resists earnest production [CL]"
 extract: 
 created: 2025-02-08 10:10
 updated: 2026-01-20 12:25

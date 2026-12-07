@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-19 on gigantic golden scisssors
-description: 
+description: "on where politicians’ staff get the gigantic golden scissors for ribbon cuttings [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-23 abstraction and labor
-description: 
+description: "two “meta” notes on nettime answering Brian Holmes about how disputes play out in the “rage against the machine” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

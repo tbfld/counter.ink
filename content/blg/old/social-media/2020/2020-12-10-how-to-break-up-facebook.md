@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-12-10 how to break up facebook
-description: 
+description: "on antitrust actions against Facebook and what the US did to AT&T as a model for breaking it up [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

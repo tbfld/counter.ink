@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-17 may have been targeted
-description: 
+description: "on the NYT headline “may have been targeted” after a gunman shot six women of Asian descent [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

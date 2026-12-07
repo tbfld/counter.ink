@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-06 jackson lears on managing public opinion
-description:
+description: "a quote from Jackson Lears on opinion polling and the management of public opinion [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-09 on engoron on the constituents of emptiness
-description: 
+description: "on a twenty-year-old comment by Judge Engoron he found while looking for a Commentpress equivalent for GitHub Pages [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-07 keep your citizens close and your traitors closer
-description:
+description: "on the problem Trump presents when he appoints ideologues like Michael Flynn [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

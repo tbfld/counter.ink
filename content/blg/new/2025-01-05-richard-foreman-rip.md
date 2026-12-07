@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-05 Richard Foreman RIP
-description: 
+description: "a remembrance of Richard Foreman, including working on the original staging of Symphony of Rats [CL]"
 extract: 
 created: 2025-01-05 09:46
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008 > Software Studies — "Information"
-description: 
+description: "a 2008 encyclopedia-style entry on the evolution of the idea of information, from Software Studies: A Lexicon [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

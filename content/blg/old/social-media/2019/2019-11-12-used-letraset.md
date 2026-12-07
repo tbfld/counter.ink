@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-12 used letraset
-description: 
+description: "a discovery that eBay is awash in Letraset [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-24 us journalism turkish purges
-description: 
+description: "on Zeynep Tufekci’s commentary and her reporting from the Istanbul airport, in relation to US journalism and the Turkish purges [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

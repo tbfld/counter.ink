@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001 > Control Shift Commons — An Interview with James Boyle
-description: 
+description: "a 2001 interview with James Boyle about the commons, published in Mute [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

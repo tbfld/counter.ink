@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-26 covid outbreaks in schools
-description: 
+description: "on school outbreaks despite precautions and the soul-searching over social distancing [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

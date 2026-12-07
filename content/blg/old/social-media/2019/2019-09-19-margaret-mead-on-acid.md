@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-19 margaret mead on acid
-description: 
+description: "an image post titled “margaret mead on acid” from 2019 [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

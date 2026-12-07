@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-08-30 saint chuck colson
-description:
+description: "on Chuck Colson’s reputation as a social reformer and what Wikipedia says about his honorary degrees [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

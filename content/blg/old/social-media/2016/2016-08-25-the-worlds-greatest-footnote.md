@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-08-25 the worlds greatest footnote
-description: 
+description: "on Klaus Theweleit’s Male Fantasies footnote and machine learning “discovering” gender bias [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

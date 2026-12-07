@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-01-17 jo andres rip
-description:
+description: "a remembrance of Jo Andres, a former neighbor tb did lights for, including at a show at La Mama [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-16 how edus handle covid
-description: 
+description: "on how a university handles COVID-19, with crude plans but little staff or expertise [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

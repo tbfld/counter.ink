@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-19 academic executive compensation
-description: 
+description: "on academic executive compensation and the focus governance groups should take [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

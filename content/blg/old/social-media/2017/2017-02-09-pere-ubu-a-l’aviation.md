@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-02-09 pere ubu a l’aviation
-description:
+description: "a one-line post about Pere Ubu à l’aviation, noting his life is complete [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

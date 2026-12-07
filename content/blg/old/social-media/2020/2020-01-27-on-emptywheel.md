@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-27 on emptywheel
-description: 
+description: "on Marcy “emptywheel” Wheeler and the depth and precision of her analyses [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

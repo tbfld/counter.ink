@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-06 inherent vice
-description: 
+description: "on the movie Inherent Vice, which he calls one of the best he’s seen in a long time [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

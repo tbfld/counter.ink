@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-20 so many nazis so little time
-description: 
+description: "on US liberals’ shock at how many fellow citizens reject liberal values, despite decades of warnings [CL]"
 extract: 
 created: 2025-02-20 21:25
 updated: 2026-01-20 12:25

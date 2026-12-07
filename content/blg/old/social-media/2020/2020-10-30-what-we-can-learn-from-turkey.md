@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-10-30 what we can learn from turkey
-description: 
+description: "on a New York Times line about Turks who opposed the coup, and what the US can learn from Turkey [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

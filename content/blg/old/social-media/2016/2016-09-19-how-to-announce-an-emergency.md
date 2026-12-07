@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-19 how to announce an emergency
-description: 
+description: "on how to announce an emergency, an email to The New School administration and faculty senate about hysterical alert messages [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

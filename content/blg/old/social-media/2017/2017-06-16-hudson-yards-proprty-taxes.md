@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-06-16 hudson yards proprty taxes
-description:
+description: "on Hudson Yards property taxes, which he warned about in 2002–2003 during the Olympics push [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

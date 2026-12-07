@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-06-20 a monopoly on legitimate anonymity
-description: 
+description: "on the EUIPO’s Cancellation Division ruling about Banksy and the idea of a monopoly on legitimate anonymity [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

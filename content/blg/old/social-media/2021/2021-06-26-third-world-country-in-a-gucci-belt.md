@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-06-26 third world country in a gucci belt
-description: 
+description: "on the phrase “a third world country in a Gucci belt” and why “third world” is a problematic term [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

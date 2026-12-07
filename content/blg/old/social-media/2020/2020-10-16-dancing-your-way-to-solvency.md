@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-10-16 dancing your way to solvency
-description: 
+description: "on a university’s financial troubles that he warned about as faculty senate chair, and tools he built for the senate [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

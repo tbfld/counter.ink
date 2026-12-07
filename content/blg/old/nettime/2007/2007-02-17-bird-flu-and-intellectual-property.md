@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2007-02-17 bird flu and intellectual property
-description: 
+description: "a 2007 nettime post on the IPR dispute over Indonesia’s H5N1 bird flu samples [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

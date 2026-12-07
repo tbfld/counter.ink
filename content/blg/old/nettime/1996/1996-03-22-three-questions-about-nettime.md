@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1996-03-22 three questions about nettime
-description: 
+description: "three basic questions about nettime’s traffic becoming more random and ranting, posted in 1996 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

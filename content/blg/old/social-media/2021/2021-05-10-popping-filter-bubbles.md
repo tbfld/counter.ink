@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-10 popping filter bubbles
-description: 
+description: "on why he doesn’t like sharing public-intellectual pieces about popping filter bubbles [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

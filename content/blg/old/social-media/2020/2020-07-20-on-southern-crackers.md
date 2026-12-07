@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-20 on southern crackers
-description:
+description: "on being a non-Southerner who spends part of the year in the South, and what he has learned there [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

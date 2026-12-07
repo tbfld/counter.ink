@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2009-11-18 on phil agre
-description: 
+description: "a nettime post on Phil Agre having gone missing, with links to his late-1998 cri de coeur [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

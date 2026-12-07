@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-30 on bsky and mastodon
-description: 
+description: "on Bluesky and Mastodon, arguing Mastodon hasn’t died but is rolling along in a low-key way [CL]"
 extract: 
 created: 2025-01-30 10:08
 updated: 2026-01-20 12:25

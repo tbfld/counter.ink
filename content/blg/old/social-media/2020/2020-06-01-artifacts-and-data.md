@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-06-01 artifacts and data
-description:
+description: "on replies to a question about preserving artifacts and data, such as the answer “Nazi memorabilia” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

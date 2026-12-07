@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-08-22 dischargeable student debt
-description: 
+description: "on dischargeable student debt and the familiar tells of a GMU economist [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

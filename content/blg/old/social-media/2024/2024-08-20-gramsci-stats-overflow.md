@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-20 gramsci stats overflow
-description: 
+description: "an image post titled “gramsci stats overflow” from 2024 [CL]"
 extract: 
 created: 2024-11-24 10:01
 updated: 2026-01-20 12:25

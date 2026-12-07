@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-20 at the intersection of
-description: 
+description: "on the writing rule “make metaphors concrete,” starting from “at the intersection of” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

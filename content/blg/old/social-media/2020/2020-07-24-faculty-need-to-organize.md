@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-24 faculty need to organize
-description: 
+description: "on a must-read piece arguing US higher education is going off a cliff, echoing what he has said for a decade [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

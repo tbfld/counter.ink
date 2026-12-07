@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-08-13 men in feminism women in blockchain
-description: 
+description: "an image post titled “men in feminism women in blockchain” from 2018 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

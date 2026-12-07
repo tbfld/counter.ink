@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-29 the reign of terror — Heritage style
-description: 
+description: "on a pattern in the early Trump administration’s moves, from DOGE onward, that the media hasn’t begun to see [CL]"
 extract: 
 created: 2025-01-29 08:11
 updated: 2026-01-20 12:25

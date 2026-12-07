@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-16 pantone as provocation
-description: 
+description: "on a Pantone color named for gas mask filters to honor the Hong Kong protests [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

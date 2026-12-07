@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-04-20 dnc lawsuit
-description:
+description: "on the DNC lawsuit and one of the forms of relief it requests [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

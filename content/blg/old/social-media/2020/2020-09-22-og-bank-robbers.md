@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-09-22 og bank robbers
-description: 
+description: "on an exhibition installed in a former Citibank space, and a folder of bank robberies the bank left behind [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

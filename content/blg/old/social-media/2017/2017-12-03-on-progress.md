@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-03 on progress
-description: 
+description: "on progress and Sahlins’s Stone Age Economics, in a comment worked up into a post [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-02-05 on barbrook and dery
-description:
+description: "a 1998 nettime reply to Mark Dery in the “Californian Demonology” thread [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

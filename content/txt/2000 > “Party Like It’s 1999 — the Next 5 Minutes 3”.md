@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000 > "Party Like It's 1999 — the Next 5 Minutes 3"
-description: 
+description: "a 2000 conference writeup of Next 5 Minutes 3, the tactical media event held around Amsterdam [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

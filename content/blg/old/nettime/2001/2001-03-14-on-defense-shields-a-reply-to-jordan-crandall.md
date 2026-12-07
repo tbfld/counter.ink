@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-03-14 on defense shields a reply to jordan crandall
-description: 
+description: "a 2001 nettime reply to Jordan Crandall on missile defense shields, in the “Armor, Amour” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

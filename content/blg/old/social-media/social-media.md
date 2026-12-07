@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: social media
-description:
+description: "a compilation of social media posts, ranging from ephemeral snark to short essays [CL]"
 extract:
 created: 2024-11-20 23:04
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-23 covid and architecture
-description: 
+description: "on the pandemic and architecture, recalling the Tines in Vernor Vinge’s A Fire Upon the Deep [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

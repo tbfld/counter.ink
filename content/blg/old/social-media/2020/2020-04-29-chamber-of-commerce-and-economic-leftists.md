@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-29 chamber of commerce and economic leftists
-description: 
+description: "a quip that only economic leftists haven’t been forced by COVID-19 to change their views [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

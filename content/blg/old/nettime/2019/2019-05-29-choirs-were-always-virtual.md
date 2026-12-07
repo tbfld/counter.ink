@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-05-29 choirs were always virtual
-description: 
+description: "a nettime reply to John Preston arguing that choirs were always virtual, prompted by Eric Whitacre’s Virtual Choir [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

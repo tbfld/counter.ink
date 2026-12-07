@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-28 defining normalcy downward
-description: 
+description: "an image post titled “defining normalcy downward” from 2017, with the caption “WTF. Three results?” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

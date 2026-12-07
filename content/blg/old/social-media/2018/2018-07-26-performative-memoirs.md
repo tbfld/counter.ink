@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 201807 26 performative memoirs
-description:
+description: "a quip about the performative turn in official memoirs [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

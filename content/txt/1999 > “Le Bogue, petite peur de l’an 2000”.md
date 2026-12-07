@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999 > “Le Bogue, petite peur de l’an 2000”
-description: 
+description: "a 1999 essay on the Y2K bug, published in Le Monde diplomatique as “Le Bogue, petite peur de l’an 2000” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

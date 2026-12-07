@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-16 Schrodinger’s razor
-description: 
+description: "an image post titled “Schrodinger’s razor,” a meme tagged philosophy and information visualization [CL]"
 extract: 
 created: 2025-01-16 21:23
 updated: 2026-01-20 12:25

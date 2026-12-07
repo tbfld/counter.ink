@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-21 kavanaughs expressions
-description:
+description: "on Kavanaugh’s facial expressions [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

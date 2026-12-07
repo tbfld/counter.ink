@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011 > "WikiLeaks Has Radically Altered the Military Diplomatic Information Complex — 10 Reasons For and Against"
-description: 
+description: "a 2011 conversation with Florian Cramer about WikiLeaks, commissioned by Mute [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04
