@@ -268,7 +268,7 @@ When social media came along, it more or less put an end to blogging. It’s got
 	- [[2026-02-19-hate-crimes-and-the-problem-of-classes|Hate crimes and the problem of classes]]
 	- [[2026-02-19-question-of-the-day|2026-02-19 question of the day]]
 	- [[2026-02-19-the-epstein-files-and-the-personnel-records|The Epstein files and personnel records]]
-	- [[2026-02-20-two-thoughts-on-ethics|2026-02-20 two thoughts on ethics]]
+	- [[2026-02-20-two-thoughts-on-ethics]]
 	- [[2026-02-22-an-epidemic-of-pseudo-suicides|2026-02-22 an epidemic of pseudo-suicides]]
 	- [[2026-02-23-nuclear-subs-and-greenland|Nuclear subs and Greenland]]
 	- [[2026-02-23-one-sick-sailor|2026-02-23 one sick sailor]]
@@ -290,7 +290,7 @@ When social media came along, it more or less put an end to blogging. It’s got
 	- [[2026-04-07-forensic-dystopianism|2026-04-07 forensic dystopianism]]
 	- [[2026-04-07-klaus-gnomi|2026-04-07-klaus gnomi]]
 	- [[2026-04-08-luftgründer.jpeg]]
-	- [[2026-04-08-luftgrunder|2026-04-08 luftgründer]]
+	- [[2026-04-08-luftgrunder]]
 	- [[2026-04-08-nyt-on-back-as-satoshi-article|The NYT on Adam Back-as-Satoshi]]
 	- [[2026-04-09-satoshi-cypherpunks-and-java|Satoshi, Cypherpunks, and Java]]
 	- [[2026-04-11-what-counts-as-a-concentration-camp|2026-04-11 what counts as a concentration camp]]
@@ -322,6 +322,7 @@ When social media came along, it more or less put an end to blogging. It’s got
 	- [[2026-07-25-the-direction-of-dimensional-typography|The direction of dimensional typography]]
 	- [[2026-07-26-incrementalism-by-experience|Incrementalism, by experience]]
 	- [[2026-07-29-peeling-in-the-years|2026-07-29-peeling in the years]]
+	- [[2026-08-03-velvet-underground-interview-third-ear-1970]]
 	- [[2026-08-04-fun-with-corporation-names|2026-08-04 fun with corporation names]]
 	- [[2026-08-04-preweb-flyers-from-1980-s-nyc|2026-08-04-pre-web flyers from 1980s nyc]]
 	- [[2026-08-19-the-greatest-tv-broadcast-ever|2026-08-19 the greatest tv broadcast ever]]
@@ -341,7 +342,6 @@ When social media came along, it more or less put an end to blogging. It’s got
 	- [[2026-10-27-the-israeli-election|The Israeli election]]
 	- [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat supreme court corruption]]
 	- [[2026-11-14-uss-south-dakota-mystery|The Curious Case of the USS South Dakota]]
-	- [[2026-08-03-velvet-underground-interview-third-ear-1970|2026-08-03-velvet underground interview third ear 1970]]
 	- [[new|NEW!]]
 - **[[old|old]]**
 	- **[[nettime|nettime]]**
