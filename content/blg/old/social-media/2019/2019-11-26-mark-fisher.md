@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-26 mark fisher
-description: 
+description: "a quoted passage from Mark Fisher, with a note on unofficial audiobooks read in a computer voice [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

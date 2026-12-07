@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-25 found novel
-description: 
+description: "a “novel” made entirely of image captions from an AOL page [CL]"
 extract: 
 created: 2025-01-25 06:28
 updated: 2026-01-20 12:25

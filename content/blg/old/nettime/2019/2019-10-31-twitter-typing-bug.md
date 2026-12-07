@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-31 twitter typing bug
-description: 
+description: "a nettime post on Europanto 3.0 and a macOS Catalina bug that stops the Twitter desktop app accepting some keys in passwords [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

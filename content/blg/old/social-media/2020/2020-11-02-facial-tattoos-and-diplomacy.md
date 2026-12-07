@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-02 facial tattoos and diplomacy
-description: 
+description: "on a facial tattoo as a diplomatic gesture, with body modification as a proxy in sci-fi [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

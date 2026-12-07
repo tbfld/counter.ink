@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-27 msm and nyc
-description: 
+description: "on “MSM” as mostly a code word for NYC [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

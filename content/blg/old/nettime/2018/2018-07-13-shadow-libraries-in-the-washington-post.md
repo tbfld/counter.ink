@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-13 shadow libraries in the washington post
-description: 
+description: "a nettime note praising Joe Karaganis and Balazs Bodo’s Washington Post overview of shadow libraries [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

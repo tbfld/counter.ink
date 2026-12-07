@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-06 market extremists
-description:
+description: "on “market extremists” as a better name than “libertarians” [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

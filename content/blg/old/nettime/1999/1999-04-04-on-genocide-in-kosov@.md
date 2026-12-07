@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-04-04 on genocide in kosov@
-description: 
+description: "a 1999 nettime reply on Mick Hume’s “Genocide: what’s in a word?” and the rhetoric around Kosovo [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-08 on adaweb demise
-description: 
+description: "a 1998 nettime reply to Stephen Pusey on the demise of Adaweb and funding digital culture [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-26 instrumental causality
-description: 
+description: "on whether video games cause passivity rather than violence, and the simplicity of instrumental causality [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

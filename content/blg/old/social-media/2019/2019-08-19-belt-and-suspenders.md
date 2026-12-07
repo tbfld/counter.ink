@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-19 belt and suspenders
-description: 
+description: "on a belt-and-suspenders design whose suspenders end in a belt loop with its own loop for the belt loop [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

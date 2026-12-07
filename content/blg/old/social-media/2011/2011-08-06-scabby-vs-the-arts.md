@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-08-06 scabby vs the arts
-description: 
+description: "an image post titled “scabby vs the arts” from 2011 [CL] [tk]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

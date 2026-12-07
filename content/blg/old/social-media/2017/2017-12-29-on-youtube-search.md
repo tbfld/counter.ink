@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-29 on youtube search
-description: 
+description: "on the wish for advanced search operators on YouTube for vinyl crackle, static videos of printed objects and specific years [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

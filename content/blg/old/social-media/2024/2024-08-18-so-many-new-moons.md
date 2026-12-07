@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-18 so many new moons
-description: 
+description: "on a run of big moons and a claim that a Native American tribe called it by a particular name [CL]"
 extract: 
 created: 2024-11-24 10:40
 updated: 2026-01-20 12:25

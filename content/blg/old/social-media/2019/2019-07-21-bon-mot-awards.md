@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-21 bon mot awards
-description: 
+description: "a proposal for an award for bons mots, nominating a line about the Johnson clan [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

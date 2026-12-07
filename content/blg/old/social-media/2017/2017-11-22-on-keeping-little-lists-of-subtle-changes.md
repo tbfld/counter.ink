@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-22 on keeping little lists of subtle changes
-description:
+description: "on the meme about keeping a list of what changed after Trump’s election [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

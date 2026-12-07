@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-27 american abuse
-description:
+description: "on right-wing attacks on debate moderator Lester Holt, and America’s relationship to abuse [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

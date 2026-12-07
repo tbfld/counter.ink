@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-04-02 shannonian hermeneutics
-description:
+description: "on Google returning no results for “Shannonian hermeneutics” and its variants [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

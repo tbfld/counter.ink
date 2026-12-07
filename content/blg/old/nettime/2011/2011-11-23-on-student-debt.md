@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-11-23 on student debt
-description: 
+description: "a 2011 nettime post on student debt, noting that education debt in the US used to be dischargeable [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

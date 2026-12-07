@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-13 judd legum
-description: 
+description: "on Judd Legum’s Popular Info newsletter and its story on a right-wing magazine becoming Facebook’s fact checker [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

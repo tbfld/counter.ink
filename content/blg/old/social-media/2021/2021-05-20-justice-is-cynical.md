@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-20 justice is cynical
-description:
+description: "on a Supreme Court journalist speaking matter-of-factly about the justices’ cynical planning [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

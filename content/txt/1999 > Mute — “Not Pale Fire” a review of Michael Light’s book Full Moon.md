@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999 - Mute — "Not Pale Fire" a review of Michael Light's book Full Moon
-description: 
+description: "a 1999 review for Mute of Michael Light’s book Full Moon, with an essay by Andrew Chaikin [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

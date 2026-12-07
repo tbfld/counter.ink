@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-11 WiReD cover
-description:
+description: "on a profound historical meditation in a Wired cover with no good copy online [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

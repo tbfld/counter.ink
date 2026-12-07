@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-10-03 london0 calling
-description:
+description: "an image post titled “london0 calling” from 2017, with the caption “O&BTW” [CL] [tk]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

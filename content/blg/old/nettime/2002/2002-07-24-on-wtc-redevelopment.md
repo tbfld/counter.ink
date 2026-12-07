@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2002-07-24 on wtc redevelopment
-description: 
+description: "a 2002 nettime post with questions on the redevelopment of the World Trade Center site [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

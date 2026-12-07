@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008 > Design Dictionary — "Visual Communication"
-description: 
+description: "a 2008 design dictionary entry for “visual communication” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

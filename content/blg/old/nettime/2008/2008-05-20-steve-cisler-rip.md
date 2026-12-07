@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008-05-20 steve cisler rip
-description: 
+description: "a nettime post remembering Steve Cisler, later published on Bruce Sterling’s blog [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

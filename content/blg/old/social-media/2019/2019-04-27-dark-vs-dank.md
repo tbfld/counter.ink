@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-27 dark vs dank
-description: 
+description: "on a front-page headline about the US government “memeing” and getting “kind of dark,” and the dark-versus-dank wording [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-06-27 dark fiber under and over supply a reply to michael gurstein
-description:
+description: "a 2001 nettime reply to Michael Gurstein on dark fiber and the geography of over- and under-supply [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

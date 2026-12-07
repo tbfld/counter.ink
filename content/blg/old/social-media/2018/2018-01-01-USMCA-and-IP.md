@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-01-01 USMCA and IP
-description:
+description: "on the USMCA and its changes to intellectual property and the digital economy [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-09 alphabetical art
-description: 
+description: "on the NYT obituary for Rutherford Chang and his “obsessive, but not compulsive” art, such as 3,400 copies of the Beatles’ White Album [CL]"
 extract: 
 created: 2025-02-09 20:18
 updated: 2026-01-20 12:25

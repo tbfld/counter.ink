@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-05-04 a libertarian is a socialist who hasnt been infected yet
-description: 
+description: "on Alex Tabarrok’s argument about what the US government could do, and the libertarian-who-hasn’t-been-infected quip [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

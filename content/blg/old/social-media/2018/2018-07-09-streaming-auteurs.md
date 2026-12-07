@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-09 streaming auteurs
-description:
+description: "a quip that the essence of cinema today is waiting for Apple’s volume icon to linger on screen [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

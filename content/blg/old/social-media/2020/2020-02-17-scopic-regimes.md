@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-02-17 scopic regimes
-description: 
+description: "on a “scopic regime” and the implication that everyone should stop traveling to see things [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

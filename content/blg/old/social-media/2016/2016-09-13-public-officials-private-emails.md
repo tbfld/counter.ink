@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-13 public officials private emails
-description: 
+description: "on how private email used for public business by elected officials becomes a public record [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

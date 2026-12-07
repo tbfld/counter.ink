@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-09 ios and intersectionality
-description: 
+description: "on iOS autocompleting “intersectionality” as cultural infrastructure that has left the academy behind [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

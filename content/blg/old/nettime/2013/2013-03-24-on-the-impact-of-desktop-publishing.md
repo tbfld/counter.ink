@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-03-24 on the impact of desktop publishing
-description: 
+description: "a 2013 nettime reply to Morlock Elloi on the impact of desktop publishing, in a thread on factory-floor knowledge [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

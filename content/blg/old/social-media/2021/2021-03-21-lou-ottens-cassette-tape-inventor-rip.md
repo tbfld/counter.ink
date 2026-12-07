@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-21 lo ottens cassette tape inventor rip
-description: 
+description: "on the sudden interest in Lou Ottens, inventor of the cassette tape, on his death [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

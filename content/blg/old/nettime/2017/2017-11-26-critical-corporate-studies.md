@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-26 critical corporate studies
-description:
+description: "a 2017 nettime reply on critical literature about big tech corporations, saying the suggestions focus too narrowly on “tech” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

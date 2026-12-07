@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-20 new yorker on hrc
-description: 
+description: "on a New Yorker article about Hillary Clinton and how women of her generation were raised [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

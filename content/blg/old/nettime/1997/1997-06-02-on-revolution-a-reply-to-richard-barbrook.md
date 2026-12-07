@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-06-02 on revolution a reply to richard barbrook
-description: 
+description: "a 1997 nettime reply to Richard Barbrook on revolution, Marx and Engels, in the “Piran / Zero Work” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

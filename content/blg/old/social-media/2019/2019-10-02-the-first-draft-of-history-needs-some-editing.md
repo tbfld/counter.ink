@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-02 the first draft of history needs some editing
-description: 
+description: "on the New York Times calling Secretary of State Pompeo’s moves a skirmish in an epic impeachment struggle, and the “first draft of history” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

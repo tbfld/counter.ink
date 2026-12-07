@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-03 the future of fecal implants
-description: 
+description: "a one-line post about fecal implants, said to sum it all up [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

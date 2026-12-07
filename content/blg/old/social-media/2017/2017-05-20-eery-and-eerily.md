@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-05-20 eery and eerily
-description: 
+description: "on why “eery” and “eerily” signal a writer who didn’t think it through [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

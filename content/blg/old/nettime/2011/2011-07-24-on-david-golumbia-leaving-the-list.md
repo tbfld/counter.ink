@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-07-24 on david golumbia leaving the list
-description: 
+description: "a 2011 nettime post on David Golumbia leaving the list, in a thread on Aaron Swartz [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

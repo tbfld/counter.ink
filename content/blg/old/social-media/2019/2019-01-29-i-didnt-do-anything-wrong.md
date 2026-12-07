@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-01-29 i didnt do anything wrong
-description: 
+description: "a quoted litany from a former Cambridge Analytica worker listing ties to Russia, Julian Assange and WikiLeaks [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

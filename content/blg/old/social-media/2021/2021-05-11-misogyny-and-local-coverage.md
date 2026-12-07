@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-11 misogyny and local coverage
-description: 
+description: "on NYC mayors, misogyny and local coverage, in a post about low expectations [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-06-15 mussel of the day
-description: 
+description: "a new series, “mussel of the day” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

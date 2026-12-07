@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-11-04 media leadership
-description:
+description: "on the Murdochs, the English PM’s texts and the News of the World scandal [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

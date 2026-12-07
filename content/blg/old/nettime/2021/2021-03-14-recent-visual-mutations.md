@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-14 recent visual mutations
-description: 
+description: "a 2021 nettime reply to Felix Stalder on recent visual mutations, in the “what does monetary value indicate?” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

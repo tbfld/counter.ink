@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-11-27 all creatures terrible and fabulous
-description: 
+description: "on how the experience of thinking resembles a paint mixer, and the aesthetics and poetics that follow from it [CL]"
 extract: 
 created: 2024-11-27 10:41
 updated: 2026-01-20 12:25

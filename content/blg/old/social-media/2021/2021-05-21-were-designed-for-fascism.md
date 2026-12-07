@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-21 were designed for fascism
-description: 
+description: "on a New York Times columnist blaming cognitive evolution for the GOP’s fascist turn [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

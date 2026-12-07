@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-09-28 student debt and inappropriate conversations
-description: 
+description: "on growing numbers of students with debt, and the C-suite’s reaction at TNS [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-05-18 obsessively inward focus of the cultural left
-description: 
+description: "on the conclusion that the cultural left’s inward focus can be understood as tragedy [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

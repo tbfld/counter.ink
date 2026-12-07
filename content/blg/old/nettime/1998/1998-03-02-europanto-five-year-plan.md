@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-02 europanto five year plan
-description: 
+description: "a forwarded 1998 mock announcement, “Towards a Europanto: a five-year plan” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-05-02 multigenerational households
-description: 
+description: "on multigenerational households as the historical rule, not a trend needing jargon like the “reverse boomerang effect” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

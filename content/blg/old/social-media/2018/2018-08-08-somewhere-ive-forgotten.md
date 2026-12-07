@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-08-08 somewhere ive forgotten
-description:
+description: "an image post titled “somewhere ive forgotten” from 2018 [CL] [tk]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

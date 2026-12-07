@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-31 embarking and debarking
-description: 
+description: "on a headline about embarking and debarking and the Anglo habit of performing class [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

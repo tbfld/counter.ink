@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-05 tailgunner
-description:
+description: "on visiting the National Mighty Eighth Museum while researching WW2-era aviation history [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

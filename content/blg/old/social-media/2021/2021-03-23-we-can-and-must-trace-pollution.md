@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-23 we can and must trace pollution
-description: 
+description: "on the “Ecocide as an international crime” podcast with Ute Meta Bauer and Nabil Ahmed, after weeks of intense work [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

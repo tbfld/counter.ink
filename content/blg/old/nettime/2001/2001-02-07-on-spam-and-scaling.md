@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-02-07 on spam and scaling
-description:
+description: "a 2001 nettime reply to James Ryan on spam and scaling, using a megaphone analogy [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

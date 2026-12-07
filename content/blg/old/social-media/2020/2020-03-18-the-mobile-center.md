@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-03-18 the mobile center
-description: 
+description: "on how the political center has lunged in a few weeks of the COVID-19 crisis [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-06-20 seven levels of negation
-description: 
+description: "on a sentence with seven levels of negation and why things are hard to make sense of [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

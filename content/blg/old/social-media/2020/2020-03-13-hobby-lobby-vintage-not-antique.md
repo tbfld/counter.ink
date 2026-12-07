@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-03-13 hobby lobby vintage not antique
-description: 
+description: "on Hobby Lobby’s trouble over smuggled artifacts and papyrus fragments [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-03-28 unenforcing the unconstitutional
-description:
+description: "on Scalia’s remark about the government calling a law unconstitutional but enforcing it anyway [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

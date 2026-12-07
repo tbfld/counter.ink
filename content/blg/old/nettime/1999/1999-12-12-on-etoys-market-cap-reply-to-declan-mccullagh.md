@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-12-12 on etoys market cap reply to declan mccullagh
-description: 
+description: "a 1999 nettime reply to Declan McCullagh on eToys paying in market cap for bullying etoy [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

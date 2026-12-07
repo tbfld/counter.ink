@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-04 DeSantis and the DoD
-description: 
+description: "on rumors of Ron DeSantis as Secretary of Defense, arguing the focus on “anti-woke” noise misses his calculated authoritarianism [CL]"
 extract: 
 created: 2024-12-04 13:41
 updated: 2026-01-20 12:25

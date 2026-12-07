@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-02 mr dilbert apologizes sort of
-description: 
+description: "on Dilbert author Scott Adams’s apology and how America struggles with responsibility and guilt [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2014-10-16 morozov medina and the new yorker
-description: 
+description: "a nettime reply on the controversy over Evgeny Morozov, “highbrow journalism,” Medina and The New Yorker [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-26 accidental retro dataviz
-description: 
+description: "on current dataviz that goes wrong and returns to its forgotten 1970s splendor [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

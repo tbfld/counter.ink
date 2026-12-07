@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-04-03 late capitalism
-description:
+description: "on late capitalism as a counter-WYSIWYG process of conning you into buying things [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

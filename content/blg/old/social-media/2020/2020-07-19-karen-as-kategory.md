@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-19 karen as kategory
-description: 
+description: "on the origins of “Karen” as a category and how it casts uses of gender and age in sharp relief [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

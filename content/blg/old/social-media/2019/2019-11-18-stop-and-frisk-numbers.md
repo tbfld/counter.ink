@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-18 stop and frisk numbers
-description: 
+description: "on Michael Bloomberg’s defense of stop-and-frisk and the numbers behind it [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

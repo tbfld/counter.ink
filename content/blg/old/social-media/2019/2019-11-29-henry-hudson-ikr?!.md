@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-29 henry hudson ikr?!
-description: 
+description: "a Thanksgiving-themed find from the kid’s archives, about Henry Hudson [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

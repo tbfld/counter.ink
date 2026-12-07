@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-15 no more negation
-description: 
+description: "on why the usual criticisms of Boris Johnson and Trump as lazy and incompetent miss the point [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

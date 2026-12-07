@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-03-19 zeppelin over london
-description: 
+description: "a post of a zeppelin over London during WWI, lit by searchlights, with a dead link noted [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

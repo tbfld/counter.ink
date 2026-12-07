@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-18 tangled literary histories
-description: 
+description: "on Jean Echenoz’s new novel Bristol, and why he is so little known in the English-speaking world [CL]"
 extract: 
 created: 2025-01-18 11:50
 updated: 2026-01-20 12:25

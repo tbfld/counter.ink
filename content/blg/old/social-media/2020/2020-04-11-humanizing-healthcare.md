@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-11 humanizing healthcare
-description: 
+description: "on medics wearing photos of themselves smiling for COVID-19 patients [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

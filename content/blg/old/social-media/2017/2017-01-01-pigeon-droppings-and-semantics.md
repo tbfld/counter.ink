@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-01 pigeon droppings and semantics
-description:
+description: "on pigeon droppings and semantics, via a passage on Fodor’s theory of meaning [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-02-25 on student debt
-description: 
+description: "a 2011 nettime reply to Margaret Morse on student debt, in the “How a Library Saved My Life” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

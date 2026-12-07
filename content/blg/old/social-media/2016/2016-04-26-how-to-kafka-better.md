@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-26 how to kafka better
-description:
+description: "on a short essay about book cover design by his former student Erik Carter, and the Kafka covers [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

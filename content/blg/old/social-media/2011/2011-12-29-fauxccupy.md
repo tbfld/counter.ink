@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-12-29 fauxccupy
-description: 
+description: "on cops clearing a fake occupation set in a movie-set replica of Occupy Wall Street [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-13 on anti southernism
-description:
+description: "on why he has become allergic to Yankee anti-southern arrogance, which casts all Southerners as white [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

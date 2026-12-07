@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2003-10-06 on american anti intellectualism
-description: 
+description: "a 2003 nettime reply to Trebor Scholz on American anti-intellectualism and Andrew Jackson [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

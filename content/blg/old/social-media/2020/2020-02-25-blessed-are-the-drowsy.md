@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-02-25 blessed are the drowsy
-description: 
+description: "a Nietzsche line about the drowsy, posted as a bon mot [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

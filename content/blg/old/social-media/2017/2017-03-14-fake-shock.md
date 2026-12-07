@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-03-14 fake shock
-description: 
+description: "on Claude Rains and the air-quotes walk-back of “shocked” in Casablanca [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

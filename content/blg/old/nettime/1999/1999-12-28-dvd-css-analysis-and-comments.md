@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-12-28 dvd css analysis and comments
-description: 
+description: "a 1999 nettime post analyzing the DVD-CSS lawsuit, with remarks [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

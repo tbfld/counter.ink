@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-04-15 on william gaddis
-description: 
+description: "on William Gaddis and something strange and amazing only Gaddis fans would appreciate [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-23 hallelujah maybe
-description: 
+description: "on a stranger-than-expected essay about “Hallelujah” and a song that has become a soundtrack [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

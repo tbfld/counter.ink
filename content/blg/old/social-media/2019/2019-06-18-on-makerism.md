@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-06-18 on makerism
-description: 
+description: "on a nettime thread about the death of makerism [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

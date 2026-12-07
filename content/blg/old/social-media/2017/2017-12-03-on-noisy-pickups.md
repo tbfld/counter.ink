@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-03 on noisy pickups
-description:
+description: "on his twelve-year-old’s feminist LOLs about speakers added to quieter V6 pickups [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

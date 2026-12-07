@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-11 assange live
-description: 
+description: "a nettime post on coverage of Julian Assange’s arrest, which overlooks the years of ambiguous confinement before it [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

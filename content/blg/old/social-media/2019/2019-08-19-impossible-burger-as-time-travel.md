@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-19 impossible burger as time travel
-description: 
+description: "on the Impossible Whopper tasting like a hamburger from early-1970s Britain [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

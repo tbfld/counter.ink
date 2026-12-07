@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2007-12-27 on the semantic web and taxonomies
-description: 
+description: "a 2007 nettime reply to Scot McPhee on the semantic web, ontology and taxonomies [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

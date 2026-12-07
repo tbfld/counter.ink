@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-25 chris markers cat
-description: 
+description: "on Chris Marker’s commissioned machinima avatar of his cat Guillaume-en-Egypte [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

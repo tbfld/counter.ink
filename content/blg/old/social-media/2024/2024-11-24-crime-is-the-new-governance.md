@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-11-24 crime is the new governance
-description: 
+description: "on the idea that criminality is the new governance [CL]"
 extract: 
 created: 2024-11-24 10:52
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-30 on the history of complexity
-description: 
+description: "a nettime reply to William Waites on where to draw the system boundary and on the history of complexity [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

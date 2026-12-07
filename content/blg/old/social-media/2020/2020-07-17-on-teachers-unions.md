@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-17 on teachers unions
-description: 
+description: "on a teachers union leader balancing teachers’ panic against what the public can digest [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

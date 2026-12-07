@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-18 performing rats
-description:
+description: "on opportunist rats making a show of leaving the ship [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

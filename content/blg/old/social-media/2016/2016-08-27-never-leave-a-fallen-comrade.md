@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-08-27 never leave a fallen comrade
-description:
+description: "on tensions between new technologies and military ethics, and the unit culture of never leaving a fallen comrade [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

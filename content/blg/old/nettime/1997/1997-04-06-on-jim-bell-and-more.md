@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-04-06 on jim bell and more
-description: 
+description: "a 1997 nettime post on Jim Bell and on what “net discourse” really means [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

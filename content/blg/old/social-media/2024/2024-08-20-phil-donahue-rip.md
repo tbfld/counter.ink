@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-20 phil donahue rip
-description: 
+description: "a post marking the death of Phil Donahue, shared with a note on his support for LGBTQ people [CL]"
 extract: 
 created: 2024-11-24 09:53
 updated: 2026-01-20 12:25

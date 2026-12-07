@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-27 salt life decals
-description: 
+description: "an image post titled “salt life decals” from 2024 [CL] [tk]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000 > "ICANN — Defending Our Precious Bodily Fluids"
-description: 
+description: "a 2000 essay on ICANN, “Defending Our Precious Bodily Fluids,” published in Heise’s Telepolis [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

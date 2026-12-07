@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-09-01 is this even an election really
-description: 
+description: "a nettime reply on whether the 2020 US election is really an election, in the “This is what fascism looks like” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

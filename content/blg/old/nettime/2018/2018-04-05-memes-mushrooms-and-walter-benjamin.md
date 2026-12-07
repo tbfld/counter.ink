@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-04-05 memes mushrooms and walter benjamin
-description: 
+description: "a nettime reply to Geert Lovink on memes, mushrooms and Walter Benjamin, responding to “Rude Awakening: Memes as Dialectical Images” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

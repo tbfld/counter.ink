@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-14 on nuclear command and control under trump
-description: 
+description: "on a headline and URL that disagree about the Senate exploring the president’s nuclear authority [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

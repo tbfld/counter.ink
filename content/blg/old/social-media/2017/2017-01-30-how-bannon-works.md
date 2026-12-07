@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-30 how bannon works
-description:
+description: "on Bannon as an antinomian nihilist and the habits of thought behind his methods [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

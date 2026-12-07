@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-10-23 Assange  on reading
-description:
+description: "a quote from Julian Assange on looking forward to a day of reading in prison [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

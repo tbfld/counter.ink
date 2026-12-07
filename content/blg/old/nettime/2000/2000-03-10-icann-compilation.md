@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-03-10 icann compilation
-description: 
+description: "a 2000 nettime compilation of messages on ICANN, including Esther Dyson’s call for support for its Membership At Large [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

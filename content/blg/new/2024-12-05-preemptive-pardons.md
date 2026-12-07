@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-05 preemptive pardons
-description: 
+description: "on reports that the White House is weighing preemptive pardons, as a sign of failing to grasp the threat Trump poses [CL]"
 extract: 
 created: 2024-12-05 21:18
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-22 how trump works
-description:
+description: "on how Trump works, following an acceptance speech that stuck to a prepared script [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

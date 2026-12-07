@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-05-27 covid and aids
-description:
+description: "on Larry Kramer talking about AIDS in 1982 and parallels with government abandonment during COVID-19 [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

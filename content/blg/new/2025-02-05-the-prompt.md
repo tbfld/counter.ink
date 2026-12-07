@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 25 02 05 the prompt
-description: 
+description: "on a viral “ultimate” AI prompt from TikTok that asks a chatbot to reveal your hidden narrative [CL]"
 extract: 
 created: 2025-02-05 06:55
 updated: 2026-01-20 12:25

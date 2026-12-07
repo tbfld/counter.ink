@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-12-07 on cryptome and how the net has changed
-description: 
+description: "a nettime reply on Cryptome, early leaking and how the net has changed, amid the WikiLeaks coverage [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

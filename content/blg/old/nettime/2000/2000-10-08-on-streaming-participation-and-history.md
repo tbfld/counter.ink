@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-10-08 on streaming participation and history
-description: 
+description: "a 2000 post to the mediafest list with unstreamed thoughts on streaming, participation and history [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

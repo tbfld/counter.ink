@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2008-09-20 on financial and governance crises
-description: 
+description: "a 2008 nettime post on the financial crisis, governance and “the mother of all subprime mortgages” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

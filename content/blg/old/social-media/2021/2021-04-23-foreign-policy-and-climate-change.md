@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-04-23 foreign policy and climate change
-description: 
+description: "on a piece connecting foreign policy and climate change and a call to restructure post-WWII multilateralism [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

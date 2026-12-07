@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-02 who likes what i say
-description:
+description: "a New Year’s wish to control who likes what he says [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

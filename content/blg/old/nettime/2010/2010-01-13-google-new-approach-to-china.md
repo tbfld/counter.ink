@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-01-13 google new approach to china
-description: 
+description: "a nettime post on Google’s new approach to China, which he finds astonishing [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

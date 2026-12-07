@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-10 on ethics and robotics
-description: 
+description: "on ethics and robotics, and the unsolicited images that Facebook keeps resurfacing [CL]"
 extract: 
 created: 2024-11-24 10:42
 updated: 2026-01-20 12:25

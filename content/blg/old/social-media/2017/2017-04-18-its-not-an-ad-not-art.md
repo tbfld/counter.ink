@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-04-18 its not an ad not art
-description:
+description: "on the idea that placing artwork near an original can never be permitted, and why it is not an ad [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

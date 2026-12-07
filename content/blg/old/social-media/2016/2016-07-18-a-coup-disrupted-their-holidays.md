@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-18 a coup disrupted their holidays
-description: 
+description: "on Reuters’ claim that the hotel where Erdoğan was staying in Marmaris was attacked by troops [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

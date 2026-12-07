@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2027(?) > "The List as Open Collectivity — nettime at 25 Years and Counting"
-description: 
+description: "an insider account of the Nettime mailing list at 25 years, co-written with Felix Stalder and nettime [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

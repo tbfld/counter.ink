@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-05-09 blacklisting brazil
-description: 
+description: "a note that the Open Syllabus Project added Brazil to its “blacklist” of countries where disclosing teaching choices can endanger faculty [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

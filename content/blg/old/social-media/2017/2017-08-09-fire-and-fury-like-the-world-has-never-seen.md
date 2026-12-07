@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-09 fire and fury like the world has never seen
-description: 
+description: "on “fire and fury” and the fact that Beijing is about 500 miles from Pyongyang [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

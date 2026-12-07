@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-03-20 Europanto
-description: 
+description: "a forwarded Europanto text, a mock mashup of European languages about a G7 information-society pilot project [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

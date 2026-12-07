@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-05-14 amazing name
-description: 
+description: "on the name of Anton von Padua Alfred Emil Hubert Georg Graf von Arco auf Valley, assassin of Kurt Eisner [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

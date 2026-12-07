@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2015 > Open Education — A Study in Disruption
-description: 
+description: "a 2015 study of open education as disruption, described as an exceptionally lucid overview of actually existing practices [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

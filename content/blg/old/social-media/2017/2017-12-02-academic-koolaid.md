@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-02 academic koolaid
-description:
+description: "a one-line quip about edu-admin kool-aid [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

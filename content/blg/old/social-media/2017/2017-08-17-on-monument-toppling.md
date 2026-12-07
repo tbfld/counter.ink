@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-17 on monument toppling
-description:
+description: "on monument toppling, which he says follows national regime change, sent to a mailing list [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

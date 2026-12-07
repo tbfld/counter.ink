@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-05 age and the dems
-description: 
+description: "on Joe Biden’s age and the crowded Democratic field, citing the Washington Examiner [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

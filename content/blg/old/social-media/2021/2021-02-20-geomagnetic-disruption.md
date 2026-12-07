@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-02-20 geomagnetic disruption
-description: 
+description: "on a fascinating story about geomagnetic disruption with carefully hedged academic quotes [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

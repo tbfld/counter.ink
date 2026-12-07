@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-15 adapting kremlinology
-description: 
+description: "on adapting kremlinology to read who’s in and who’s out in the US [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

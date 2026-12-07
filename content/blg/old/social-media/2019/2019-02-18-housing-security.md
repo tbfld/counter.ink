@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-02-18 housing security
-description: 
+description: "on a short, concrete article showing how housing security is becoming a touchstone [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

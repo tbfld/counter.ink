@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-12 how to stop a trump
-description: 
+description: "on how to stop Trump from escalating chaos until he can’t [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

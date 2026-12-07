@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-06-05 post structuralism a reply to stahlman
-description: 
+description: "a 1997 nettime reply to Mark Stahlman on post-structuralism and economic rationalism in the “Political Economics 101” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

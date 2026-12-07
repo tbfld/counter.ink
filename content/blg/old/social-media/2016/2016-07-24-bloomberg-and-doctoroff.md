@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-24 bloomberg and doctoroff
-description: 
+description: "on Bloomberg and Doctoroff, and Bloomberg’s remark about the NYPD as his own army [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

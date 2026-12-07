@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-20 fa fa fa fa fascism
-description: 
+description: "on a party that “deserves to go out of business” for threatening members who refuse to endorse racism and misogyny [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

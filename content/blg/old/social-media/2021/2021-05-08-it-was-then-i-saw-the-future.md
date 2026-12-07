@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-08 it was then i saw the future
-description: 
+description: "on an anecdote of Eno hearing Donna Summer’s “I Feel Love” and calling it the future of dance music [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

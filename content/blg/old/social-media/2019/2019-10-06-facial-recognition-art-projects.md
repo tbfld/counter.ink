@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-06 facial recognition art projects
-description: 
+description: "on facial-recognition art projects, one of which he finds great [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

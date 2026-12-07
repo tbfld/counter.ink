@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-25 chronic onlinification of the right
-description: 
+description: "on Paolo Gerbaudo’s Guardian piece about Musk, X and the chronic onlinification of the far right [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

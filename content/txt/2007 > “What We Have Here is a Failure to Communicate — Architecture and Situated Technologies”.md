@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2007 > "What We Have Here is a Failure to Communicate — Architecture and Situated Technologies"
-description: 
+description: "a 2007 writeup of the Architecture and Situated Technologies symposium held in New York in October 2006 [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-14 four allegories
-description: 
+description: "a 1998 nettime post of “Four Allegories,” extracted from RISKS Digest 19.63 [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

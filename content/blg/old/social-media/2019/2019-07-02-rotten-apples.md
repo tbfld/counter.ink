@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-02 rotten apples
-description: 
+description: "on a strategy for marginalizing rotten cops by making them dead weight for their departments [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

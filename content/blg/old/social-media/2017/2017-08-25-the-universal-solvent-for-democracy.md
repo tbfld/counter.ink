@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-25 the universal solvent for democracy
-description: 
+description: "a comment on the right having stumbled onto a universal solvent of democracy [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

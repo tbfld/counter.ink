@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-02 hopkins on krakatoa
-description: 
+description: "on Gerard Manley Hopkins’s description of the Krakatoa sunsets [CL]"
 extract: 
 created: 2024-11-17
 updated: 2026-01-20 12:25

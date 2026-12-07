@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-12-07 nyc businesses and landlords
-description: 
+description: "on a jaw-dropping but misleading list of New York businesses and landlords, and a failure of framing [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

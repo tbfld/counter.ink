@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-27 my new apps
-description:
+description: "a joke announcement of a new app, Unhigh.ly, using ML and a personal sonic weapon [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

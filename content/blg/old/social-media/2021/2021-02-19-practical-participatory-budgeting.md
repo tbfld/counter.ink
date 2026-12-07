@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-02-19 practical participatory budgeting
-description: 
+description: "on a Tallahassee transit agency survey that gives you an imaginary $100 to allocate [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

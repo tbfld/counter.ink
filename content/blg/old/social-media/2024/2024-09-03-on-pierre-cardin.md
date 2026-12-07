@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-03 on pierre cardin
-description: 
+description: "on learning that Pierre Cardin was the first French designer to diversify the runway [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

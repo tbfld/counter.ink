@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-09-29 georgetown prep
-description: 
+description: "on Georgetown Prep, central to the Kavanaugh explosion yet almost entirely escaped from scrutiny [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

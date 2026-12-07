@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-13 recorded poetry then and now
-description: 
+description: "on Amanda Gorman’s new poem riffing on the movie Wicked, and on recorded poetry then and now [CL]"
 extract: 
 created: 2024-12-13 06:29
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-12-31 statistics and patriarchy
-description: 
+description: "on antique “erotic” dice from the early 18th century and the roots of statistics in patriarchy [CL]"
 extract: 
 created: 2024-12-31 11:36
 updated: 2026-01-20 12:25

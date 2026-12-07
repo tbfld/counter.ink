@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-04-07 grundmann a letter from amsterdam
-description: 
+description: "a 1999 nettime post on the destruction of bridges, including one that carried network services, and a letter from Amsterdam [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

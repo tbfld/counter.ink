@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-01-10 on walls in us politics
-description: 
+description: "on the symmetry between Reagan’s “tear down this wall” and Trump’s wall [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

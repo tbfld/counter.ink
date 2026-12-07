@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-09-23 historicizing threats to kids
-description: 
+description: "on the historical context missing from research on threats to kids, with a ’70s LA anecdote [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010 > "Safe•Connect — A Report"
-description: 
+description: "a 2010 policy report, “Safe•Connect,” that follows on from his essay on telecenters [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

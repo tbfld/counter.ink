@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-07-03 on the need to rethink privacy and surveillance
-description: 
+description: "a 2013 nettime reply on the need to rethink privacy and surveillance, in the thread on Europe’s outrage over NSA spying [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

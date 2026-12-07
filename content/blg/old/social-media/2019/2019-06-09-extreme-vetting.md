@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-06-09 extreme vetting
-description: 
+description: "a quip that extreme vetting sounds almost exactly like the tenure process [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

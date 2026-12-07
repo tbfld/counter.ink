@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-20 view from my office
-description: 
+description: "a post of the view from his office [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

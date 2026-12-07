@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-19 and our policy is
-description: 
+description: "on airline refunds, after canceling a trip to Italy booked for March [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

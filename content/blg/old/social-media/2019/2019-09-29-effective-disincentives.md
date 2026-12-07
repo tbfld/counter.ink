@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-29 effective disincentives
-description: 
+description: "on Boris Johnson and the incentives for politicians who pursue Brexit whatever it takes [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

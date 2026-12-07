@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-04-08 sprinklers for giuliani
-description: 
+description: "on Rudy Giuliani signing the sprinkler requirement into force in 1999 after opposing it [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

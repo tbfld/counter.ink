@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-09 data cheerleaders
-description: 
+description: "on data cheerleaders, asking outfits like Knight to address the dark side of “data” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

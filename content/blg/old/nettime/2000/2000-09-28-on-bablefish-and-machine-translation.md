@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-09-28 on bablefish and machine translation
-description: 
+description: "a 2000 nettime reply to Julian Dibbell on Babelfish and machine translation [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

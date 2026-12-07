@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-06 chindogu and turing machines
-description: 
+description: "on a design-class exercise that asks what makes a door a door, and what it suggests about chindogu and Turing machines [CL]"
 extract: 
 created: 2025-01-06 08:51
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-07-07 on hobby lobby
-description: 
+description: "on Hobby Lobby and a legal technicality about the defendants in an antiquities complaint [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

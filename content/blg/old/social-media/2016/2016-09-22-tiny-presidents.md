@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-22 tiny presidents
-description: 
+description: "on political staffers’ Photoshop mockups with tiny presidents to pre-walk their bosses through event settings [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

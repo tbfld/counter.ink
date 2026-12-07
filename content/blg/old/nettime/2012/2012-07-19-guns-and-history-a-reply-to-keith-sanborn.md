@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-07-19 guns and history a reply to keith sanborn
-description: 
+description: "a 2012 nettime reply to Keith Sanborn arguing that guns are just props in a larger theater of history [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

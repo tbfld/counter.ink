@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-09 on trump and nuclear control
-description: 
+description: "on the US nuclear command-and-control decision tree and its branches for when civilian authority is uncertain [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

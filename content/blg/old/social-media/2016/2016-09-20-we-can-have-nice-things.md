@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-09-20 we can have nice things
-description: 
+description: "on Lawrence Liang’s summary of a stellar ruling by India’s High Court, and why we can have nice things [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

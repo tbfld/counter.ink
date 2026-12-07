@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-30 browser extensions
-description: 
+description: "a proposal for a browser extension that swaps every headline for a thinking-face emoji [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

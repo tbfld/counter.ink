@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-24 outsider art and sharing
-description: 
+description: "on outsider art’s commodification, and on people like John Maizels and Mike McGonigal who preserved its context [CL]"
 extract: 
 created: 2025-01-24 19:07
 updated: 2026-01-20 12:25

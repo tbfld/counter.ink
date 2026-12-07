@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998–1999 > “DNS — A Short History and a Short Future”
-description: 
+description: "a 1998–1999 essay on the history and future of the DNS, first published in Rewired (Berlin) as “A Higher Level of Abstraction” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

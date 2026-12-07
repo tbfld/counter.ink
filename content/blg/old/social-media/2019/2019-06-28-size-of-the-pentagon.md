@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-06-28 size of the pentagon
-description: 
+description: "a quote that the Pentagon is nearly 40 times bigger than the State Department [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-05-07 lacan and polanski
-description:
+description: "an excerpt from Stuart Schneiderman’s Death of an Intellectual Hero, added in 2026, on Lacan and Polanski [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

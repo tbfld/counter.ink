@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-01-12 nyt discovers there isnt one history
-description: 
+description: "on the New York Times “discovering” that there isn’t one history, and Frances Fitzgerald’s book on the subject [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

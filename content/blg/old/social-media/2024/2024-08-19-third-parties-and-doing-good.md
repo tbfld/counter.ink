@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-19 third parties and doing good
-description: 
+description: "on third parties and doing good, a soundbite that his eighteen-year-old daughter led him to [CL]"
 extract: 
 created: 2024-11-24 10:09
 updated: 2026-01-20 12:25

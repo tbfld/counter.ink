@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-19 the cost of wellness
-description: 
+description: "on a $50 million university wellness center and the demands students have been making [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

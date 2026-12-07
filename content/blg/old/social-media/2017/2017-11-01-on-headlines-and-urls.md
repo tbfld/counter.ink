@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-01 on headlines and urls
-description: 
+description: "on how headlines and URLs diverge, a window into how the news copes with “fake news” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

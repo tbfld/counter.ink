@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-10-15 just dont redo it
-description:
+description: "a call for a moratorium on re-verbs like restore, revitalize and renew [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

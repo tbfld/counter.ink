@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-12 sextuple negation
-description: 
+description: "on a vaccination headline with half a dozen levels of negation [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

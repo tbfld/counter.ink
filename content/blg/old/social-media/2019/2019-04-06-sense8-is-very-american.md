@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-06 sense8 is very american
-description: 
+description: "on watching the first season of Sense8 and the very American reply “I know exactly what you mean” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

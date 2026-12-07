@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-08-23 on erdogans pseudo coup
-description: 
+description: "on how badly the NYT got punked by Erdoğan’s pseudo-coup, comparing it to Judith Miller’s role [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

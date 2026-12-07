@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1999-11-10 on the cybersquatting bill
-description: 
+description: "a 1999 nettime reply to Felix Stalder on the US bill against “cybersquatting” and ICANN’s board [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

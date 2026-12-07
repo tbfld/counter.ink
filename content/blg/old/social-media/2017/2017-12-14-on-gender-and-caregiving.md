@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-14 on gender and caregiving
-description:
+description: "a short post agreeing that you don’t have to be female to be a primary caregiver [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

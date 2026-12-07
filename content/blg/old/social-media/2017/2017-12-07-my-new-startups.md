@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-07 my new startups
-description:
+description: "a joke announcement of new startups, including Donjr.io, a voice app [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

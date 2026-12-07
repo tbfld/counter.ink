@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-24 unclear on the concept of history
-description: 
+description: "on an AI ethics “thinkfluencer” demanding that tech workers have the right to know how their work is used in perpetuity [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

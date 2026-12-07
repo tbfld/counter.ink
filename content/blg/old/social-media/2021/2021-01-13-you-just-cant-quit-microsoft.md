@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-13 you just cant quit microsoft
-description: 
+description: "on giving in to buying from Microsoft after refusing since the mid-1980s [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-12-20 the whatever aesthetic
-description: 
+description: "on how the emphasis on design and branding has driven up the cost of opening a restaurant [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

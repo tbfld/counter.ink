@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-30 icann soliciting comments on metaphorical diseases
-description: 
+description: "on ICANN soliciting comments on five metaphorical diseases that could affect the domain name system [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-03-02 on world wealth a reply jesse hirsh
-description: 
+description: "a 1997 nettime reply to jesse hirsh on world wealth and corporatist rhetoric, in the “Anarchives: Electronic Commerce” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

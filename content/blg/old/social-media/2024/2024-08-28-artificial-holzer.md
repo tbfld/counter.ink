@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-28 artificial holzer
-description: 
+description: "on his brief experiments with AI image generation and an artificial Jenny Holzer [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

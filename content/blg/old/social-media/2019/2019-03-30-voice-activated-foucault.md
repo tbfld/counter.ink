@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-30 voice activated foucault
-description: 
+description: "a post noting that nettimer Morlock Elloi spotted the book on top, headed “voice activated Foucault” [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

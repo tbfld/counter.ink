@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-01 open universities
-description: 
+description: "on chairing the faculty senate at The New School, berating its president, and what open universities could be [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-02 the avalanches
-description:
+description: "on falling in love with The Avalanches’ album We Will Always Love You [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

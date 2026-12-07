@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-25 assange courting destruction
-description:
+description: "on Assange’s book When Google Met WikiLeaks and a conversation with someone who worked on it [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

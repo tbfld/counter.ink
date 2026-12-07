@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012-12-27 printing and fabbing
-description: 
+description: "on how 3D printing is closer to fabbing, following McKenzie Wark’s thread [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

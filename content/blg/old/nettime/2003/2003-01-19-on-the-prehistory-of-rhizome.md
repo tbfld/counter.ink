@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2003-01-19 on the prehistory of rhizome
-description: 
+description: "a 2003 nettime post on the history behind Rhizome’s “burn rate” discussion [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

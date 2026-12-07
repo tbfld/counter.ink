@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-19 proposed PUSSYGRABBING bill
-description:
+description: "on a bill text provided for reconciliation under the fiscal year 2018 budget resolution [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

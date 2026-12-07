@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-25 on de supremacizing
-description: 
+description: "a 2021 nettime reply to McCorkle T. Diamond on rightist lore about brainwashing and mind control, in the “In God We Tryst” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

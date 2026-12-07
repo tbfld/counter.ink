@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-01-01 dual use tech
-description: 
+description: "a nettime reply to Brian Holmes on dual-use technology and military investment, in a thread on blockchain [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

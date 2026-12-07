@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-18 europeans on americans and trump
-description: 
+description: "a 2016 nettime reply to Angela Mitropoulos in the “What is the meaning of Trump’s victory?” thread, on Europeans commenting on Americans [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

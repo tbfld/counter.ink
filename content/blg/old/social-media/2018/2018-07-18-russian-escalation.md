@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-18 russian escalation
-description: 
+description: "on Russia’s reported wish to arrest Michael McFaul and Putin’s effort to link the Mueller probe to tax-evasion allegations [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

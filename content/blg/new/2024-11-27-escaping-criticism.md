@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-11-27 escaping criticism
-description: 
+description: "a post of Pere Borrell del Caso’s 1874 painting “Escaping Criticism” [CL]"
 extract: 
 created: 2024-11-27 21:29
 updated: 2026-01-20 12:25

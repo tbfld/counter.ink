@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-04-12 circumcision creates killers
-description: 
+description: "an image post titled “circumcision creates killers” from 2016 [CL] [tk]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

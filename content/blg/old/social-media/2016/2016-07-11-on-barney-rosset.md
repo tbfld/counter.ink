@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-07-11 on barney rosset
-description: 
+description: "on Barney Rosset’s memoirs and the work that went into putting them together [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

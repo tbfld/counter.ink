@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-05-09 21st c fishing license
-description:
+description: "a quip about DNA collection, except in California [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

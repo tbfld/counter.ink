@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2012 > "Nettime – Fortsetzung folgt..."
-description: 
+description: "a 2012 essay on Nettime, “Fortsetzung folgt…,” published in Vergessene Zukunft: Radikale Netzkulturen in Europa [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

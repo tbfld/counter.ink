@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-04-01 nyc is constantly getting lost
-description: 
+description: "on NYC’s cottage industry of mourning the loss of yet another obscure place [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-12-01 student debt as indentured servitude
-description: 
+description: "on AOC sharing a 1970 New York Times op-ed on student debt and how “centrist” positions turn out to be rightist [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

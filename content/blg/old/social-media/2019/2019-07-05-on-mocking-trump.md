@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-05 on mocking trump
-description: 
+description: "on the energy spent mocking Trump’s flub about shutting down airports, and what it covers for [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

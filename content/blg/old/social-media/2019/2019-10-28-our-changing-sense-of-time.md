@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-10-28 our changing sense of time
-description: 
+description: "praise for a BuzzFeed piece on our changing sense of time [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

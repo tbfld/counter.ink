@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-16 origins of the slow mo replay
-description: 
+description: "on the history of dataviz and Frank Gilbreth’s 1917 publicity stunt as an origin of the slow-motion replay [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

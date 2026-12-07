@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-10-10 bannon in court
-description: 
+description: "on Steve Bannon in a squalid courtroom and the details that say so much [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

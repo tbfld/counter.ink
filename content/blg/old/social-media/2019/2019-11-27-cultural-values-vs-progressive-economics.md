@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-27 cultural values vs progressive economics
-description: 
+description: "on stories about farmers who voted Republican and the collapse of family farming [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

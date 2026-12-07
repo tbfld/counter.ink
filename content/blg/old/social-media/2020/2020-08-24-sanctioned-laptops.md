@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-24 sanctioned laptops
-description: 
+description: "on schools being unable to get laptops for remote study because of sanctions on Chinese companies [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

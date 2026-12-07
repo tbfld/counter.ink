@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-29 passing randalorian litmus tests
-description: 
+description: "on why he used Nearly Free Speech for websites, and its statement about passing Randalorian litmus tests [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-17 stolen pieces of a petrified forest
-description: 
+description: "on a piece about stolen pieces of a petrified forest and the Museum of Jurassic Technology [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

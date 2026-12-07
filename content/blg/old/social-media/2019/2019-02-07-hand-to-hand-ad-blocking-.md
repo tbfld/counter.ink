@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-02-07 hand to hand ad blocking
-description: 
+description: "on a news site that splits the word “Sponsored” into 11 separate DOM elements to defeat ad blocking [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

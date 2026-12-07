@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-20 what the us left needs
-description:
+description: "on what the US left needs, and why a politics based on manners won’t save cultural liberals [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

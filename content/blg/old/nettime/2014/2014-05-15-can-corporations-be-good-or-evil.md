@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2014-05-15 can corporations be good or evil
-description: 
+description: "a nettime reply on whether corporations can be good or evil, in a thread on tensions among Bay Area elites [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

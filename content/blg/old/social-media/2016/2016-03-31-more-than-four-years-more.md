@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-03-31 more than four years more
-description:
+description: "on Clinton versus Sanders, and the questions of reelection chances and what the nominee could do [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

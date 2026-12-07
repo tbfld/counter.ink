@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-12-30 on scaling
-description: 
+description: "a nettime reply to Morlock Elloi on the idea of scaling, in a thread on “Anthropocene Socialist” movements [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

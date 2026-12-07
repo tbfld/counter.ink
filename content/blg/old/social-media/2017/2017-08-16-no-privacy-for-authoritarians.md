@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-08-16 no privacy for authoritarians
-description: 
+description: "on Tucows removing dailystormer.com under its privacy-service terms [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-02-21 overrated dataviz
-description: 
+description: "on a new dataviz style as a tacit admission that graphs and charts are overrated [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

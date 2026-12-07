@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-05-14 grades above all
-description: 
+description: "on Harvard students demanding a normal fall semester “no matter what” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

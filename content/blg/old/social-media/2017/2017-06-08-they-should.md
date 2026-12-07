@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-06-08 they should
-description:
+description: "on “they,” the imagined agency outside actual political institutions that Americans appeal to [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

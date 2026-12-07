@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-08-25 too many phds
-description: 
+description: "on an odd LARB essay about too many PhDs, fighting data with rhetoric [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

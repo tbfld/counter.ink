@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-12-07 fb as food court
-description:
+description: "on Facebook as a food court, and self-promoters as guests who show up at a dinner party [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

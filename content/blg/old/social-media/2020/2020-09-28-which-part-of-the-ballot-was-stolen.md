@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-09-28 which part of the ballot was stolen
-description: 
+description: "on the risk to the House in the 2020 election, where every seat is up for reelection [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

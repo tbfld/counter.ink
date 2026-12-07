@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-06-06 verizon pole repairs not
-description: 
+description: "on Verizon agreeing to fix 15,000 poles in Pennsylvania alone [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

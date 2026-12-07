@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-11-06 on james bridle
-description:
+description: "on James Bridle’s essay “Something is wrong on the internet,” which he finds close to right [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

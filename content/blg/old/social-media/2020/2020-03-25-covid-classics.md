@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-03-25 covid classics
-description: 
+description: "an image post titled “covid classics” from 2020, with the caption “2020-03-24” [CL] [tk]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

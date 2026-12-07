@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-08-13 zuck and pubs
-description: 
+description: "on Mark Zuckerberg’s latest, via a report about a senior Facebook executive and Republicans [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

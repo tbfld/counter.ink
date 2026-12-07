@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-10-28 on value btc and the blockchain
-description: 
+description: "on why Bitcoin is to blockchain as biplanes are to aviation, an arbitrary early instance of something larger [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

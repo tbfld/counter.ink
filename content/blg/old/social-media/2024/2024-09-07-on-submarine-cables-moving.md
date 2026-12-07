@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-07 on submarine cables moving
-description: 
+description: "on measuring ocean transport through the voltages induced in submarine cables [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

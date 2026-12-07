@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1992 > “Television”
-description: 
+description: "a 1992 essay on television, first published in Stanford Humanities Review [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

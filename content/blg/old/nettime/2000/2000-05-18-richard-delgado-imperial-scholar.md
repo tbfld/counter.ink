@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-05-18 richard delgado imperial scholar
-description: 
+description: "a 2000 nettime reply to Michel Goldhaber on Richard Delgado’s “The Imperial Scholar,” in a thread on a free-software survey [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

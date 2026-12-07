@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-31 btc and austrian theory
-description:
+description: "a 2017 nettime reply to Morlock Elloi on Bitcoin and Austrian economic theory [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

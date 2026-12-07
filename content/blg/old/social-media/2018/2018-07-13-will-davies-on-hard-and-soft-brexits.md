@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-07-13 will davies on hard and soft brexits
-description:
+description: "on Will Davies’s New York Times piece on hard and soft Brexits [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

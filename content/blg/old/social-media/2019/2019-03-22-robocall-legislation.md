@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-03-22 robocall legislation
-description: 
+description: "a skeptical take on a story about US corporations’ efforts to protect people from robocalls [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

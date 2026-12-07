@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2000-06-14 on photocopying a reply to wark 3
-description:
+description: "a 2000 nettime reply to McKenzie Wark on photocopying (part 3) [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-05-06 on scarfolk
-description: 
+description: "on Scarfolk and its forgery of a 1960s Penguin and Puffin style [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-01-30 actually you can make it up
-description: 
+description: "on the claim that you can’t make this stuff up, when many did predict those horrors [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

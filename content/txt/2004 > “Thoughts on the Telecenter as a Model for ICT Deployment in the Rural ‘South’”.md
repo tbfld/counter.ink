@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2004 > "Thoughts on the Telecenter as a Model for ICT Deployment in the Rural 'South'"
-description: 
+description: "a 2004 essay on the telecenter as a model for ICT deployment, drawing on his work with Drazen Pantic [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

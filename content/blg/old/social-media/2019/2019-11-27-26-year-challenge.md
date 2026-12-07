@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-11-27 26 year challenge
-description: 
+description: "a joke about an old email arriving as a twenty-six-year challenge [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

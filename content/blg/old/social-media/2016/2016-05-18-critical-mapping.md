@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-18 critical mapping
-description: 
+description: "on critical mapping and an epidemic of meaningless “maps” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

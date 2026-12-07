@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-10-28 slow experts fast events
-description: 
+description: "on why expert analyses are slow and bogged down in proceduralism compared with maverick observers [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

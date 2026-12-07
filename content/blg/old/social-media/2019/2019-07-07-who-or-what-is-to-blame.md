@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-07 who or what is to blame
-description: 
+description: "on how criticism of Hillary Clinton as a candidate drew intense pushback, and who or what is to blame [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

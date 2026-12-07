@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-05-24 the silence of the sheepskins
-description: 
+description: "on the silence of tenured professors, who have something only federal judges share [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

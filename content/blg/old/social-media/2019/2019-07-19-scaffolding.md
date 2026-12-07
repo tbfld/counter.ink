@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-19 scaffolding
-description: 
+description: "on a man eating lunch on scaffolding outside a sixth-floor window, and “scaffolding” in bureaucratic slang [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

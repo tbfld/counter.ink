@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-16 can we call it fascism yet?
-description: 
+description: "a question whether it is OK to call the GOP a fascist party yet, citing NBC [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

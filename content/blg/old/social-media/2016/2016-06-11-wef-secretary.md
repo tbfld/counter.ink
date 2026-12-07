@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-06-11 wef secretary
-description:
+description: "on a World Economic Forum figure who reminded him of upscale NYC women clinging to a designer bag [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

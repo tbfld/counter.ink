@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-09-29 on liberal denialism
-description: 
+description: "on Peter Wehner’s Atlantic piece as an example of liberal denialism about the GOP [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

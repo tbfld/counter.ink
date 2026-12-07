@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1996-01-06 forward stolen poetry
-description:
+description: "a forwarded text titled “Stolen Poetry,” posted to nettime in 1996 [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

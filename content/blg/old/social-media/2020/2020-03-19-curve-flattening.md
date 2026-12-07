@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-03-19 curve flattening
-description: 
+description: "on curve flattening as the new letter-shaped recession [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

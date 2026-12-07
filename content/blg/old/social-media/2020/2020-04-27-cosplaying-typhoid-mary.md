@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-04-27 cosplaying typhoid mary
-description: 
+description: "on an Economist chart of COVID-19 tests per confirmed case on a logarithmic scale [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

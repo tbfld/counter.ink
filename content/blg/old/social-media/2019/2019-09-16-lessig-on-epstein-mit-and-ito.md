@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-09-16 lessig on epstein mit and ito
-description: 
+description: "a quote from Lawrence Lessig on Epstein, MIT and Joi Ito, calling the matter ordinary and banal [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-29 esr cathedral and the bazaar
-description:
+description: "a 1998 nettime post on Eric S. Raymond’s “The Cathedral and the Bazaar” [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

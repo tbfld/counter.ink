@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-11-27 just say no to Santayana
-description: 
+description: "a resolution to retire Santayana’s “those who forget the past” line alongside Godwin’s Law and “future historians” [CL]"
 extract: 
 created: 2024-11-27 12:32
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-12 maybe too prophetic
-description: 
+description: "a Facebook post from 7 Nov 2024, the day after the election, reposted as perhaps too prophetic [CL]"
 extract: 
 created: 2025-02-12 23:02
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-07-25 defining democracy downward
-description: 
+description: "on a school board president who threatened to take children from families behind on lunch payments, and the backlash [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

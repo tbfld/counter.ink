@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-02-06 ringling bothers (no, that’s not a typo)
-description: 
+description: "on DeSantis’s budget proposal to move the Ringling museum from FSU, and what it suggests about a method authoritarians are developing [CL]"
 extract: 
 created: 2025-02-06 11:34
 updated: 2026-01-20 12:25

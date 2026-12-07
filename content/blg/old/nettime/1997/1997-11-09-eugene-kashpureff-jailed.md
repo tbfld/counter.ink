@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-11-09 eugene kashpureff jailed
-description: 
+description: "a 1997 nettime post on Eugene Kashpureff’s jailing, headed “keystone konspiracy” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

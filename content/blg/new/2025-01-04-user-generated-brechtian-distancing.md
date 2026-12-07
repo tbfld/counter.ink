@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-04 user generated Brechtian distancing
-description: 
+description: "on losing patience with immersive cinema and needing to break the tension while watching movies [CL]"
 extract: 
 created: 2025-01-04 07:03
 updated: 2026-01-20 12:25

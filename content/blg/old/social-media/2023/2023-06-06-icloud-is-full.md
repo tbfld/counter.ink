@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2023-06-06 icloud is full
-description: 
+description: "a post about a full iCloud, offered as the last word on the subject [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

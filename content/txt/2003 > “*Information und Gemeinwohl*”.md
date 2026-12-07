@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2003 > “*Information und Gemeinwohl*” {UNF}
-description:
+description: "a 2003 interview in the Swedish newspaper Malmö about a talk given with the Free Software Foundation’s general counsel [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2025-02-14 22:04

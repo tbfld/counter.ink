@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2025-01-07 Facebook faces the factlessness
-description: 
+description: "on Meta ending fact-checking on Facebook, flooding the zone with AI bots, and loosening content restrictions [CL]"
 extract: 
 created: 2025-01-07 10:39
 updated: 2026-01-20 12:25

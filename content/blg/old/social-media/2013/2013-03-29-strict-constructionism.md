@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-03-29 strict constructionism
-description: 
+description: "on strict constructionism and the calculations of Scalia, Thomas and Alito [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

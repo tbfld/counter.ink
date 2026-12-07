@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-01 on coarsening debasing and surveillance
-description:
+description: "on the conventional wisdom that Trump has coarsened and debased US politics, and surveillance [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-08-28 wired google history
-description: 
+description: "on a 12,000-word WIRED history of Google [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-04-13 what could possibly go wrong
-description:
+description: "a one-line post asking what could possibly go wrong [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

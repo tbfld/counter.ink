@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2023-05-09 leave no author behind
-description: 
+description: "a joke about a method that makes every author the first author [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

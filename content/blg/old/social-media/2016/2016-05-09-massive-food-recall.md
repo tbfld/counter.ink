@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-05-09 massive food recall
-description: 
+description: "on an FDA recall list covering hundreds of brands of frozen vegetables and fruit [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

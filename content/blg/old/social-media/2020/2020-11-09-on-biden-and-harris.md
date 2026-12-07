@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-11-09 on biden and harris
-description:
+description: "an excerpt from a note sent to a mailing list of telecom execs on Biden, Harris and the Democrats’ abandonment of the poor [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

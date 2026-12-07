@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-11-26 the second greatest footnote ever
-description: 
+description: "a footnote from Gregory Bateson’s “The Growth of Paradigms for Psychiatry” (ca. 1976), nominated as the second greatest footnote ever [CL]"
 extract: 
 created: 2024-11-26 12:14
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-02-06 how to talk about pete buttigieg
-description: 
+description: "on criticism of Pete Buttigieg and whether it is crypto-anti-Catholic or crypto-homophobic [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

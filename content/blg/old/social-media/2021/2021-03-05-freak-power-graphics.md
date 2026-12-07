@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-03-05 freak power graphics
-description: 
+description: "on a clenched-fist-and-badge logo and the peyote button the writer left out [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

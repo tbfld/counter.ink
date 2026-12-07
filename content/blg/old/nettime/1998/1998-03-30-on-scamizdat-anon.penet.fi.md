@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1998-03-30 on scamizdat anon.penet.fi
-description: 
+description: "a 1998 nettime post on the closing of anon.penet.fi [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

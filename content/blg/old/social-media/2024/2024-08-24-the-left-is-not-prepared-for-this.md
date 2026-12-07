@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2024-08-24 the left is not prepared for this
-description: 
+description: "on the GOP’s expected procedural challenges to Harris’s candidacy and why the left is not prepared [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

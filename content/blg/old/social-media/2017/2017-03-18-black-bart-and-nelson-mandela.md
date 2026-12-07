@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-03-18 black bart and nelson mandela
-description: 
+description: "on a Black Bart and Nelson Mandela t-shirt mashup from around 1990 [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

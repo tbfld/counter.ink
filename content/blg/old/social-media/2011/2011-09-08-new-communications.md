@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2011-09-08 new communications
-description: 
+description: "on how new forms of communication occasion a cause célèbre and the familiar script around ‘legacy’ models [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

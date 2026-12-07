@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-08-17 exemplary student journalism
-description: 
+description: "on how younger people have been depicted in the COVID-19 crisis in madonna/whore terms [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

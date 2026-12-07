@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2019-04-05 on hypocrisy
-description: 
+description: "on hypocrisy as consistent judgment applied selectively, with the New York Times as an example [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2021-08-6 eery and eerily
-description: 
+description: "on how “eery” and “eerily” now signal that the writing process has failed [CL]"
 extract: “eerily” means “management is nervous about this statement”
 created: 2025-03-04 13:23
 updated: 2026-01-20 12:25

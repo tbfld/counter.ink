@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2017-12-08 on richard hofstadters paranoid style
-description:
+description: "on Hofstadter’s “The Paranoid Style in American Politics” and why it keeps being cited [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

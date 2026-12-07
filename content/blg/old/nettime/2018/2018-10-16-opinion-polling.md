@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-10-16 opinion polling
-description: 
+description: "a nettime reply to James Wallbank on opinion polling, Brexit and Labour [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

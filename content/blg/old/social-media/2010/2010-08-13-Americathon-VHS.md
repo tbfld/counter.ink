@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2010-08-13 Americathon VHS
-description: 
+description: "on finally buying a used VHS of Americathon, a late-1970s media parody [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

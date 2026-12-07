@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-05-04 covid and the disunited states
-description:
+description: "a note first sent to a private mailing list on how the US lacks leadership both internally and externally during COVID-19 [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

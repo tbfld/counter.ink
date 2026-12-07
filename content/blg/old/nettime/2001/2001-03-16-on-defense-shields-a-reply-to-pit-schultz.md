@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2001-03-16 on defense shields a reply to pit schultz
-description: 
+description: "a 2001 nettime reply to Pit Schultz on defense shields and theory, in the “Armor, Amour” thread [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

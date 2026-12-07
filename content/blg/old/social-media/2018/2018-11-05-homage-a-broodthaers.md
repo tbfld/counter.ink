@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2018-11-05 homage a broodthaers
-description: 
+description: "a homage to Broodthaers, posted while in Belgium [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

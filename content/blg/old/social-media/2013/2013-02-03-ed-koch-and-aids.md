@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-02-03 ed koch and aids
-description:
+description: "on Ed Koch’s death and thinking about NYC and AIDS in the 1980s [CL]"
 extract:
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

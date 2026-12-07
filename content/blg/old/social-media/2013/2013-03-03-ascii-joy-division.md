@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2013-03-03 ascii joy division
-description: 
+description: "a set of ASCII-art lines evoking the Joy Division album cover wave [CL]"
 extract: 
 created: 2024-11-17 17:07
 updated: 2026-01-20 12:25

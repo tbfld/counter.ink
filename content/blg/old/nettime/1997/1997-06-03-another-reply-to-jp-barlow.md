@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 1997-06-03 another reply to jp barlow
-description: 
+description: "another 1997 nettime reply to John Perry Barlow on the Piran Nettime Manifesto, on what counts as a “construction” [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

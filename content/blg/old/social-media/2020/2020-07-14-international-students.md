@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2020-07-14 international students
-description: 
+description: "on the administration backing off its policy on international students, and the damage to US higher education [CL]"
 extract: 
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25

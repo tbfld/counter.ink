@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2016-11-20 americas love hate relationship with nyc
-description:
+description: "on the gendering of America’s love/hate relationship with NYC, prompted by the Hamilton–Pence episode [CL]"
 extract:
 created: 2024-11-17 17:08
 updated: 2026-01-20 12:25
