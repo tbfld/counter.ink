@@ -30,6 +30,8 @@ yaml_end: true
 > [!note]+ [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat Supreme Court corruption]]
 > I spent several months thinking about this and (sorry, all you AI haterz) a little over fifteen minutes with Claude drafting it: a model bill to hobble corruption on the Supreme Court by (1) requiring complete financial disclosure from all SC justices for their full tenure to date plus the five preceding years, and (2) sending any findings that a justice knowingly and willfully refused to comply, or filed materially false or incomplete information, to Congress for possible impeachment. *We can do this!*
 
+***2026-11-30:*** my kinda *Rezeptionsästhetik*: [On the reception and detection of pseudo-profound bullshit | Judgment and Decision Making](https://www.cambridge.org/core/journals/judgment-and-decision-making/article/on-the-reception-and-detection-of-pseudoprofound-bullshit/0D3C87BCC238BCA38BC55E395BDC9999)
+
 ***2026-11-30:*** [Museum of Drinking Water | Taipei Travel](https://www.travel.taipei/en/attraction/details/449) (🎩 FG)
 
 ***2026-11-30:*** [The Democratic Urgency of Left-Wing Insurgency](https://www.un-diplomatic.com/p/the-democratic-urgency-of-left-wing?utm_id=97758_v0_s00_e0_tv0)

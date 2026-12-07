@@ -29,9 +29,9 @@ Google and Apple know where users are and they change map labels based on that. 
 
 In practice, that means these map services are perfectly capable of calling it “Lake America” for US users and “Lake Ontario” for Canadian users. And, in fact, through extensive experimentation — I searched Google Maps for the two names from a US IP address and then from a Canadian IP address — I’ve determined that that’s exactly what Google does. Canadians see “Lake Ontario” and Americans see “Lake America.” I can’t be arsed to reproduce experiment this using Apple Maps *because it’s dumb and boring*.
 
-![[Screenshot 2026-09-03 at 14.37.04.png|wmed relative|center]] 
+![[2026-09-03_lake-ontario-america-02.png|wmed relative|center]] 
 
-![[Screenshot 2026-09-03 at 14.36.11.png|wmed relative|center]]
+![[2026-09-03_lake-ontario-america-01.png|wmed relative|center]]
 
 So, basically, Americans are upset that American companies “obeyed-in-advance” (remember that quaint phrase?) the American president’s diktat. His announcement carried no legal force, but — as we’ve seen — his administration aggressively pursues entities and people it perceives as obstructing it. Google and Apple could have taken a heroic stand and become embroiled in a transient non-issue, but instead they did exactly what their shareholders would want them to do: protect their investments.
 

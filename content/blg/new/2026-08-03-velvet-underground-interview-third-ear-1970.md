@@ -1,7 +1,7 @@
 ---
 yaml_begin: true
 title: 2026-08-03-velvet underground interview third ear 1970
-description: PDF + OCR of 3E's interview with Lour Reed and Doug Yule
+description: PDF + OCR of 3E's interview with Lou Reed and Doug Yule
 extract: "Lou: Now that’s a silly question."
 created: 2026-08-03 15:37
 updated: 2026-08-03 15:37
@@ -21,7 +21,6 @@ status:
 RSS: "true"
 yaml_end: true
 ---
-
 (OCRed PDF [[vu-interview-third-ear-1970-corrected-ocr.pdf]])
 ### THE VELVET UNDERGROUND
 #### Interview from *Thirdear* magazine, 1970
