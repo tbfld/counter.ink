@@ -25,6 +25,12 @@ yaml_end: true
 ---
 ## 2026
 
+### 2026-12
+
+***2026-12-07:*** updated! [[images]]
+
+***
+
 ### 2026-11
 
 > [!note]+ [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat Supreme Court corruption]]
