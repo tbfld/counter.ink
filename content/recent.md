@@ -27,6 +27,27 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-10:*** C. Lehmann in *The Nation* on: [the Dems’ gerontocracy problem](https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/)
+
+***2026-12-10:*** *Print* mag on [McSweeney's “tool roll” issue](https://www.printmag.com/publication-design/mcsweeneys-quarterly-84/), esp. [Anders Nilsen](https://www.andersbrekhusnilsen.com/)’s [measuring-tape narrative](https://www.facebook.com/andersbrekhusnilsen/posts/pfbid02izHscbyShjro89MFmTC83z1uPtsU7Z2r9eMWFqWKXnkFgvyAjrk4c6LAsxKXXQbLKl)
+
+***2026-12-10:*** [“Military Schengen”: harmonized cross-border mil transport / crisis response / infra readiness](https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/deal-to-secure-military-mobility-in-the-eu)
+
+***2026-12-10:*** [Cloudflare error-page generator](https://github.com/donlon/cloudflare-error-page)
+
+***
+
+***2026-12-09:*** [NET GAINS: A ROUNDTABLE ON NEW-MEDIA ART](https://www.artforum.com/features/net-gains-a-roundtable-on-new-media-art-200659/)
+
+***
+
+***2026-12-08:*** [The Memes That Got Us Through 2026](https://hyperallergic.com/the-memes-that-got-us-through-2026/)
+
+***
+
+***2026-12-07:*** Brad Mackay, [Comics Journalism](https://adastracomix.com/2016/04/07/comics-journalism-a-guest-post-by-brad-mackay/) (2016)
+
+***2026-12-07:*** *Help!* magazine archives: [Internet Archive 1](https://archive.org/details/Help1960s/HelpV01n081961-03.warrenabpc/) and [2](https://ia802807.us.archive.org/34/items/Help1960s/HelpV208warrenfeb1964.pdf), [covers](https://westread.blogspot.com/2014/03/help-magazine-covers-1960-1965.html) on PastPrint, [visual](https://kapowhq.com/comics/help-1960) and [textual](https://comics.lib.msu.edu/rri/hrri/help.htm) indices, 
 
 ***2026-12-07:*** [I/O/D index](https://web.archive.org/web/20261118083506/https://bak.spc.org/iod/)
 
@@ -52,7 +73,6 @@ yaml_end: true
 
 > [!note]+ [[2026-11-05-a-bill-to-defeat-supreme-court-corruption|2026-11-05-a bill to defeat Supreme Court corruption]]
 > I spent several months thinking about this and (sorry, all you AI haterz) a little over fifteen minutes with Claude drafting it: a model bill to hobble corruption on the Supreme Court by (1) requiring complete financial disclosure from all SC justices for their full tenure to date plus the five preceding years, and (2) sending any findings that a justice knowingly and willfully refused to comply, or filed materially false or incomplete information, to Congress for possible impeachment. *We can do this!*
-
 ***
 
 ### 2026-11

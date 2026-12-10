@@ -10,12 +10,13 @@ microblog entry, just beneath the pinned note.
 Format produced:   ***YYYY-MM-DD:*** [Title](URL)
 
 Layout rules (matching the existing file):
+  - new entries go at the very top of the list, directly under the first
+    `### YYYY-MM` header
   - same day as the newest entry  -> new entry goes on top of that day's
     group, separated from the next entry by one blank line
   - new day -> new entry, blank line, `***`, blank line, then the previous day
-  - new month -> `### YYYY-MM` goes above the pinned note and the old month
-    header moves below the new entry (likewise `## YYYY` if the
-    year changed)
+  - new month -> `### YYYY-MM` is added above the old month header
+    (and `## YYYY` as well if the year changed)
 """
 import argparse
 import datetime as dt
@@ -26,7 +27,6 @@ import time
 from pathlib import Path
 
 RECENT = Path(__file__).resolve().parent / "content" / "recent.md"
-PINNED_MARKER = "2026-11-05-a-bill-to-defeat-supreme-court-corruption"
 URL_RE = re.compile(r"^[a-z][a-z0-9+.-]*://\S+$", re.I)
 ENTRY_RE = re.compile(r"^\*\*\*(\d{4}-\d{2}-\d{2}):\*\*\*")
 MONTH_RE = re.compile(r"^### (\d{4}-\d{2})\s*$")
@@ -136,54 +136,35 @@ def insert_entry(text, entry_line, today):
     nl = "\r\n" if "\r\n" in text else "\n"
     lines = text.splitlines()
 
-    # end of the pinned callout block
-    start = next((i for i, l in enumerate(lines)
-                  if l.startswith(">") and PINNED_MARKER in l), None)
-    if start is None:
-        sys.exit("Couldn't find the pinned note in recent.md.")
-    end = start
-    while end + 1 < len(lines) and lines[end + 1].startswith(">"):
-        end += 1
+    # top month header = start of the list
+    h = next((i for i, l in enumerate(lines) if MONTH_RE.match(l)), None)
+    if h is None:
+        sys.exit("Couldn't find a '### YYYY-MM' header in recent.md.")
+    cur_month = MONTH_RE.match(lines[h]).group(1)
 
-    p = end + 1
+    # first content line under that header
+    p = h + 1
     while p < len(lines) and lines[p].strip() == "":
-        p += 1                                # first content line after pin
+        p += 1
 
-    m = ENTRY_RE.match(lines[p]) if p < len(lines) else None
-    same_day = bool(m and m.group(1) == today)
-
-    if same_day:
-        new = lines[:end + 1] + [""] + [entry_line, ""] + lines[p:]
+    if cur_month == today[:7]:
+        m = ENTRY_RE.match(lines[p]) if p < len(lines) else None
+        if m and m.group(1) == today:
+            block = [entry_line, ""]                      # same day: join group
+        else:
+            if p < len(lines) and lines[p].strip() == "***":
+                p += 1                                   # don't double a separator
+                while p < len(lines) and lines[p].strip() == "":
+                    p += 1
+            block = [entry_line, "", "***", ""]           # new day
+        new = lines[:h + 1] + [""] + block + lines[p:]
     else:
-        # swallow an existing separator so we don't double it
-        if p < len(lines) and lines[p].strip() == "***":
-            p += 1
-            while p < len(lines) and lines[p].strip() == "":
-                p += 1
-        prefix, new_hdrs, old_hdrs = lines[:start], [], []
-        # month header currently above the pin (and its year header, if adjacent)
-        h = next((i for i in range(start - 1, -1, -1) if MONTH_RE.match(lines[i])), None)
-        cur_month = MONTH_RE.match(lines[h]).group(1) if h is not None else None
-        if cur_month != today[:7] and h is not None:
-            y = next((i for i in range(h - 1, -1, -1) if YEAR_RE.match(lines[i])), None)
-            cur_year = YEAR_RE.match(lines[y]).group(1) if y is not None else None
-            cut = h
-            if cur_year != today[:4] and y is not None and all(
-                    l.strip() == "" for l in lines[y + 1:h]):
-                cut = y
-                new_hdrs += [f"## {today[:4]}", ""]
-                old_hdrs += [lines[y], ""]
-            new_hdrs += [f"### {today[:7]}", ""]
-            old_hdrs += [lines[h], ""]
-            prefix = lines[:cut]
-        else:
-            prefix = lines[:start]
-            # headers stay where they are; keep everything above the pin
-        if new_hdrs:
-            new = prefix + new_hdrs + lines[start:end + 1] + [""] \
-                  + [entry_line, "", "***", ""] + old_hdrs + lines[p:]
-        else:
-            new = lines[:end + 1] + [""] + [entry_line, "", "***", ""] + lines[p:]
+        # new month: new header(s) go above the old top header
+        y = next((i for i in range(h - 1, -1, -1) if YEAR_RE.match(lines[i])), None)
+        year_changed = y is not None and YEAR_RE.match(lines[y]).group(1) != today[:4]
+        at = y if year_changed and all(l.strip() == "" for l in lines[y + 1:h]) else h
+        hdrs = ([f"## {today[:4]}", ""] if year_changed else []) + [f"### {today[:7]}", ""]
+        new = lines[:at] + hdrs + [entry_line, "", "***", ""] + lines[at:]
     return nl.join(new) + (nl if text.endswith(("\n", "\r\n")) else "")
 
 

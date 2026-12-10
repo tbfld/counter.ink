@@ -20,7 +20,6 @@ tags:
   - language
 yaml_end: true
 ---
-
 To: nettime-l
 Subject: Re: <nettime> artfcity: Turbulence.org Going Offline
 From: t byfield
