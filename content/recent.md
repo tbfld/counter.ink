@@ -27,6 +27,22 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-12:*** Zoe Beloff: [Why Antigone? Notes on Straub and Huillet's film](https://www.lafuriaumana.com/why-antigone-notes-on-srraub-and-huillets-film-1992/)
+
+***2026-12-12:*** *Specky*: [The Sorbonne is crumbling. Britain’s universities face a similar fate](https://spectator.com/article/charging-eu-students-home-fees-will-drain-british-universities/?edition=us)
+
+***2026-12-12:*** [Why it matters that a spoken-word piece won the Turner](https://theconversation.com/a-spoken-word-performance-has-won-the-turner-prize-why-that-matters-for-the-future-of-art-299033)
+
+***2026-12-12:*** Blacklight [Hundreds of papers report randomly numbers as data](https://blacklight.science/posts/papers-report-rng-data/) (hello, *[Frank Benford](https://en.wikipedia.org/wiki/Frank_Benford)*)
+
+***2026-12-12:*** *WSJ* > Noonan > [AI’s ‘Three Mile Island’ Is Coming in 2027](https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?st=A1yYWy&reflink=desktopwebshare_permalink)
+
+***
+
+***2026-12-11:***  MITTR: [Pokémon Go creator built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
+
+***
+
 ***2026-12-10:*** C. Lehmann in *The Nation* on: [the Dems’ gerontocracy problem](https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/)
 
 ***2026-12-10:*** *Print* mag on [McSweeney's “tool roll” issue](https://www.printmag.com/publication-design/mcsweeneys-quarterly-84/), esp. [Anders Nilsen](https://www.andersbrekhusnilsen.com/)’s [measuring-tape narrative](https://www.facebook.com/andersbrekhusnilsen/posts/pfbid02izHscbyShjro89MFmTC83z1uPtsU7Z2r9eMWFqWKXnkFgvyAjrk4c6LAsxKXXQbLKl)
