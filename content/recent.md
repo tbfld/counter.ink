@@ -27,6 +27,26 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-16:*** [LinkedIn, a mass grave of ghost jobs, is now becoming a dating app](https://www.sfgate.com/tech/article/linkedin-dating-app-22340622.php)
+
+***
+
+***2026-12-15:*** Sounds familiar... [HDCP 2.x defeated after private keys found in firmware](https://cybernews.com/security/hdcp-defeated-reused-private-keys-firmware/)
+
+***2026-12-15:*** Alex Taek-Gwang Lee, [The Eurocentrism of Despair](https://alextglee.substack.com/p/the-eurocentrism-of-despair) (🎩 UL)
+
+***2026-12-15:*** [AI cracked Russia's doomsday radio](https://100toolkit.com/blog/uvb-76/)
+
+***
+
+***2026-12-14:*** *NYT*: [I Enrolled an AI in college — it just graduated](https://archive.li/vrcJ7) (depaywalled)
+
+***
+
+***2026-12-13:*** [MIT professors are designing a lower-cost university focused on engineering to help close the U.S. engineer gap - masslive.com](https://www.masslive.com/education/2026/12/mit-professors-envision-a-new-university-to-address-engineer-shortage.html)
+
+***
+
 ***2026-12-12:*** Zoe Beloff: [Why Antigone? Notes on Straub and Huillet's film](https://www.lafuriaumana.com/why-antigone-notes-on-srraub-and-huillets-film-1992/)
 
 ***2026-12-12:*** *Specky*: [The Sorbonne is crumbling. Britain’s universities face a similar fate](https://spectator.com/article/charging-eu-students-home-fees-will-drain-british-universities/?edition=us)
