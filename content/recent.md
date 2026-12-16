@@ -27,7 +27,9 @@ yaml_end: true
 
 ### 2026-12
 
-***2026-12-16:*** [LinkedIn, a mass grave of ghost jobs, is now becoming a dating app](https://www.sfgate.com/tech/article/linkedin-dating-app-22340622.php)
+***2026-12-16:*** [CPUs phone home, drones answer](https://promontorylabs.com/blog/chips-2/#drone-strikes)
+
+***2026-12-16:*** [LinkedIn, a mass grave of ghost jobs, is becoming a dating app](https://www.sfgate.com/tech/article/linkedin-dating-app-22340622.php)
 
 ***
 
