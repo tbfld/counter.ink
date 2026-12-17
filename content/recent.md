@@ -27,6 +27,16 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-17:*** Krebs: [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+
+***2026-12-17:*** mind-bending: xkcd: [Internet Friends](https://xkcd.com/3338/#)
+
+***2026-12-17:*** horror beyond comprehension: [2,000+ burials at a Canadian p_do-run orphanage](https://www.cbc.ca/news/canada/manitoba/lemay-forest-orphanage-cemetery-pedophile-winnipeg-9.7464098)
+
+***2026-12-17:*** *WashPo* [interviews the ridiculous head of Pioneer Works, the embattled BK arts center](https://archive.li/meRgt)
+
+***
+
 ***2026-12-16:*** [CPUs phone home, drones answer](https://promontorylabs.com/blog/chips-2/#drone-strikes)
 
 ***2026-12-16:*** [LinkedIn, a mass grave of ghost jobs, is becoming a dating app](https://www.sfgate.com/tech/article/linkedin-dating-app-22340622.php)
