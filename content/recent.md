@@ -27,6 +27,38 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-25:*** *NYer*: [An Unbeliever’s View of the Jonestown Massacre](https://www.newyorker.com/books/second-read/an-unbelievers-view-of-the-jonestown-massacre)
+
+***2026-12-25:*** [Kleefeld on Comics: Ed Emberley’s *Wizard of Op*](https://www.kleefeldoncomics.com/2020/07/the-wizard-of-op.html)
+
+***
+
+***2026-12-22:*** Bloomberg: [Berlin’s about to seize 150k apartments](https://www.bloomberg.com/news/features/2026-12-22/berlin-apartment-landlords-face-expropriation-under-erlap-plan)
+
+***2026-12-22:*** *WiReD*: [The USAID Files are a debacle for Trump](https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/)
+
+***2026-12-22:*** Hugging Face: [annas_archive_index datasets as of 2026-02-08](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet)
+
+***2026-12-22:*** [The Ideological Totalism of AI Eschatology](https://muse.jhu.edu/pub/1/article/1010131) (🎩 KB)
+
+***
+
+***2026-12-20:*** on Github: [MIT + NO CLAUDE License (MITNC-1.0): MIT-style terms for everyone but Anthropic](https://github.com/the-shop/mitnc)
+
+***
+
+***2026-12-19:***  [sci-bot](https://sci-bot.ru/)
+
+***2026-12-19:*** [Depathologisation and its discontents](https://neurodiversityandcapitalism.substack.com/p/depathologisation-does-not-equal?utm_source=share&utm_medium=android&r=79o2kv&utm_id=97758_v0_s00_e0_tv2)
+
+***2026-12-19:*** graphic/comic history of the Guggenheim Museum: [Fuff # 3](https://the-jeffrey-lightning-lewis-store.myshopify.com/products/fuff-3-comic-book)
+
+***2026-12-19:*** Gideon Ley in *Haaretz*: [Israel can no longer hide from the comparison](https://archive.li/TdbNT) (🎩 IB)
+
+***
+
+***2026-12-17:*** those were pearls that are his bones: [FDA 👍🏼 pearl shell bone repair technique](https://www.sciencealert.com/fda-clears-first-of-its-kind-bone-repair-material-made-from-pearl-shells)
+
 ***2026-12-17:*** Krebs: [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 ***2026-12-17:*** mind-bending: xkcd: [Internet Friends](https://xkcd.com/3338/#)

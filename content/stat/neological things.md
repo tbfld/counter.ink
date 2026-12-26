@@ -141,6 +141,8 @@ yaml_end: true
 
 **wordlview** ([2024-11-13](https://tldr.nettime.org/@tb/113475988618835472)): an understanding of the world based on plaing word gamed provided by hegemonic news sources
 
+**wtfeverelser** ([2026-12-21](https://www.facebook.com/tbyfield/posts/pfbid04JaBsuufQu9BYANuaNQqMZPNHuHnP3LEAo7zCsgsQAUaKLAmBpxh3ByURfn9b6eil)): someone does wtf ever is a wtfeverer; someone who else does wtfeverelser
+
 **yolocracy** (n.d., xitter)
 
 **zardozzy** (adj; [2026-09-01](https://www.facebook.com/tbyfield/posts/pfbid037pqhCmL6uggij7qwgRDqC5ZG55cGXCeh1xGbgqifft6cSnZ3aRghWmcKw5E7Nmuglx)): *Zardoz*–like or otherwise evocative of *Zardoz*
