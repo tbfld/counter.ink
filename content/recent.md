@@ -27,6 +27,16 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-27:*** *Grauniad*: [pirate radio buffs want urgent action to save London’s hidden transmitters](https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors)
+
+***2026-12-27:*** *Hellgate NYC*: [What Will Become of the Treasures in the Trash?](https://hellgatenyc.com/what-will-become-of-the-treasures-in-the-trash/)
+
+***2026-12-27:*** *Hellgate NYC*: [Why Mayor Mamdani Can't Quit NYPD Commissioner Tisch](https://hellgatenyc.com/why-mayor-mamdani-cant-quit-nypd-commissioner-tisch/?ref=morning-spew-newsletter)
+
+***2026-12-27:*** BBC: [sites want to be removed from the Unesco World Heritage List](https://www.bbc.com/travel/article/20260611-the-sites-fighting-to-be-removed-from-unesco)
+
+***
+
 ***2026-12-25:*** *NYer*: [An Unbeliever’s View of the Jonestown Massacre](https://www.newyorker.com/books/second-read/an-unbelievers-view-of-the-jonestown-massacre)
 
 ***2026-12-25:*** [Kleefeld on Comics: Ed Emberley’s *Wizard of Op*](https://www.kleefeldoncomics.com/2020/07/the-wizard-of-op.html)
