@@ -27,6 +27,8 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-27:*** Leopoldina Fortunati: [Silence as an Ornament for Women](https://www.generation-online.org/p/fp_fortunati2.htm) (🎩 NTT)
+
 ***2026-12-27:*** *Grauniad*: [pirate radio buffs want urgent action to save London’s hidden transmitters](https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors)
 
 ***2026-12-27:*** *Hellgate NYC*: [What Will Become of the Treasures in the Trash?](https://hellgatenyc.com/what-will-become-of-the-treasures-in-the-trash/)
