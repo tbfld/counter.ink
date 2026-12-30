@@ -27,6 +27,16 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-30:*** Wikipedia: [Counter-mapping](https://en.wikipedia.org/wiki/Counter-mapping)
+
+***2026-12-30:*** *NYT* thinkpiece: [AI Images Have Destroyed the Social Institution of Photography]([https://archive.li/Pdt0S](http://archive.today/2026.12.28-103922/https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html))
+
+***
+
+***2026-12-29:*** Brian Reffin Smith, [On Pedantry: A Cultural History of the Know-it-All | Leonardo/ISAST](https://leonardo.info/review/2026/01/on-pedantry-a-cultural-history-of-the-know-it-all) (🎩 BRS)
+
+***
+
 ***2026-12-27:*** Leopoldina Fortunati: [Silence as an Ornament for Women](https://www.generation-online.org/p/fp_fortunati2.htm) (🎩 NTT)
 
 ***2026-12-27:*** *Grauniad*: [pirate radio buffs want urgent action to save London’s hidden transmitters](https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors)
