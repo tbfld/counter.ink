@@ -27,6 +27,12 @@ yaml_end: true
 
 ### 2026-12
 
+***2026-12-31:*** Not my cuppa, but amazing anyway — and the UI: [Rave Tapes 1988–1995](https://ravetapes.bobolink.observer/) (🎩 MW)
+
+***2026-12-31:*** [The UN HQ sits atop Manhattan’s old Abattoir Center](https://www.tudorcityconfidential.com/2016/08/slaughter-on-first-avenue.html)
+
+***
+
 ***2026-12-30:*** Wikipedia: [Counter-mapping](https://en.wikipedia.org/wiki/Counter-mapping)
 
 ***2026-12-30:*** *NYT* thinkpiece: [AI Images Have Destroyed the Social Institution of Photography]([https://archive.li/Pdt0S](http://archive.today/2026.12.28-103922/https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html))
